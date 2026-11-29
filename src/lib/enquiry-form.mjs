@@ -17,7 +17,7 @@ export function enquiryPayload(kind, fields) {
   }
 }
 
-export function bindEnquiryForm(form, { fetchImpl = globalThis.fetch, timeoutMs = 15000, readFields = () => Object.fromEntries(new FormData(form)) } = {}) {
+export function bindEnquiryForm(form, { fetchImpl = globalThis.fetch, timeoutMs = 15000, idleLabel = "Send message", readFields = () => Object.fromEntries(new FormData(form)) } = {}) {
   let pending = false, disposed = false, controller, timer
   const button = form.querySelector('[type=submit]')
   const label = button.querySelector?.('[data-submit-label]')
@@ -53,7 +53,7 @@ export function bindEnquiryForm(form, { fetchImpl = globalThis.fetch, timeoutMs 
       error.hidden = false
     } finally {
       clearTimeout(timer); pending = false
-      if (!disposed) { controls.forEach(control => { control.disabled = false }); form.removeAttribute('aria-busy'); if (label) label.textContent = 'Send message' }
+      if (!disposed) { controls.forEach(control => { control.disabled = false }); form.removeAttribute('aria-busy'); if (label) label.textContent = idleLabel }
     }
   }
   form.addEventListener('submit', submit)

@@ -1,7 +1,7 @@
 import React from 'react'
 import { graphql, useStaticQuery } from 'gatsby'
 
-export default function Seo({ title, description, path, hero = false }) {
+export default function Seo({ title, description, path, hero = false, themeColor = "#f6f6f2", shareImage }) {
   const { site } = useStaticQuery(graphql`
     query KilnSharingMetadata {
       site {
@@ -11,14 +11,14 @@ export default function Seo({ title, description, path, hero = false }) {
   `)
   const { siteUrl, sharingOrigin } = site.siteMetadata
   const url = `${siteUrl}${path}`
-  const image = `${sharingOrigin}/images/kiln-keep-the-work-close.png`
-  const imageAlt = '“Keep the work close.” beside a charcoal Kiln One workstation with a leather handle.'
+  const image = `${sharingOrigin}${shareImage?.path ?? "/images/kiln-keep-the-work-close.png"}`
+  const imageAlt = shareImage?.alt ?? '“Keep the work close.” beside a charcoal Kiln One workstation with a leather handle.'
   return <>
     <html lang="en" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#f6f6f2" />
+    <meta name="theme-color" content={themeColor} />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <link rel="canonical" href={url} />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512" />

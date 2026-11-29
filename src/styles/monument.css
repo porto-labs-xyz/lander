@@ -212,7 +212,7 @@ dialog{border:0;background:var(--paper);color:var(--ink);width:min(680px,calc(10
 #privacy { background: var(--powder); }
 #privacy .privacy-tail { background: var(--powder); }
 #questions { background: var(--paper); }
-#interest { background: var(--pink); }
+.pilot#interest { background: var(--pink); }
 
 .service-grid article, .local-grid article { border-color: var(--outline); }
 .service-grid h3, .local-grid h3 { letter-spacing: var(--tracking-heading); }
