@@ -4,7 +4,7 @@ import { bindEnquiryForm, consentText, signupEndpoint } from '../lib/enquiry-for
 import '../styles/teaser.css'
 
 const title = 'Kiln | One place to make an ad.'
-const description = 'Kiln is building AI software for creative agencies to direct the shot, edit the cut and shape the music for short ads.'
+const description = 'Kiln is building compliant agentic software for global advertising agencies to direct the shot, edit the cut and shape the music for short ads.'
 
 export default function Page() {
   const dialog = useRef(null)
@@ -43,7 +43,7 @@ export default function Page() {
       <main className="teaser-main" id="main">
         <div className="teaser-copy">
           <h1>One place to<br />make an ad.</h1>
-          <p>We’re building AI software for creative agencies to direct the shot, edit the cut and shape the music.</p>
+          <p>We’re building compliant agentic software for global advertising agencies to direct the shot, edit the cut and shape the music.</p>
           <div className="teaser-actions" id="interest">
             <a href="mailto:richard@portolabs.xyz?subject=Kiln%20interest" onClick={openRegistration} className="teaser-primary">
               Register your interest <span aria-hidden="true">↗</span>
