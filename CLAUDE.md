@@ -2,7 +2,11 @@
 
 The primary public website is https://letskiln.xyz. Verify production changes on this domain and use it for public site links.
 
-## Homepage headline, 26 November 2026
+## Homepage direction, 29 November 2026
+
+Use a single-screen, software-first teaser headed “One place to make an ad.” Keep the Formspree registration and `/book/` routes and the privacy link. Keep existing direct hardware and About routes intact, but do not surface workstation specifications or imagery on the teaser or its sharing card. Describe models as built for agency compliance with reviewable training rights; do not promise legal clearance for every output. Richard explicitly authorised merging this redesign to `main`. This release supersedes the homepage design instructions below.
+
+## Previous homepage headline, 26 November 2026
 
 Use “Keep the work close.” for the homepage opening and link preview. Set “Keep the” above the outline, “work” inside it and “close.” below it on the right.
 

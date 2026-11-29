@@ -2,8 +2,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { bindEnquiryForm, enquiryPayload, signupEndpoint } from './enquiry-form.mjs'
 const tick=()=>new Promise(resolve=>setImmediate(resolve))
-function fixture(kind='interest') {
- const label={textContent:'Send message'};const button={disabled:false,querySelector:()=>kind==='contact'?label:null},error={hidden:true},done={focus(){}},status={hidden:true,querySelector:()=>done}
+function fixture(kind='interest', withLabel=kind==='contact') {
+ const label={textContent:'Send message'};const button={disabled:false,querySelector:()=>withLabel?label:null},error={hidden:true},done={focus(){}},status={hidden:true,querySelector:()=>done}
  const form=new EventTarget();form.dataset={enquiryKind:kind};form.reportValidity=()=>true
  form.querySelector=s=>s==='[type=submit]'?button:error;form.querySelectorAll=()=>[button]
  form.closest=()=>({querySelector:()=>status});form.setAttribute=()=>{};form.removeAttribute=()=>{};form.reset=()=>{form.resetCalled=true}
@@ -41,4 +41,15 @@ test('unmount cancels pending submission and removes its handler',async()=>{
  const f=fixture();let calls=0,signal
  const dispose=bindEnquiryForm(f.form,{readFields:()=>f.fields,fetchImpl:(_url,opts)=>{calls++;signal=opts.signal;return new Promise((_,reject)=>signal.addEventListener('abort',()=>reject(new Error('aborted'))))}})
  f.submit();dispose();f.submit();await tick();assert.equal(calls,1);assert.equal(signal.aborted,true);assert.equal(f.status.hidden,true)
+})
+test('registration restores its own submit label after a provider failure', async () => {
+ const f=fixture('interest',true)
+ const dispose=bindEnquiryForm(f.form,{idleLabel:'Register interest',readFields:()=>f.fields,fetchImpl:async()=>({ok:false,json:async()=>({})})})
+ f.submit()
+ assert.equal(f.label.textContent,'Sending…')
+ await tick()
+ assert.equal(f.error.hidden,false)
+ assert.equal(f.label.textContent,'Register interest')
+ assert.equal(f.button.disabled,false)
+ dispose()
 })
