@@ -3,8 +3,8 @@ import Seo from '../components/Seo'
 import { bindEnquiryForm, consentText, signupEndpoint } from '../lib/enquiry-form.mjs'
 import '../styles/teaser.css'
 
-const title = 'Kiln | One place to make an ad.'
-const description = 'From brief to approval, with AI video models built for agency compliance and training rights you can review.'
+const title = 'Kiln | Something is taking shape.'
+const description = 'Something is taking shape at Porto Labs.'
 
 export default function Page() {
   const dialog = useRef(null)
@@ -35,7 +35,7 @@ export default function Page() {
       <a className="skip" href="#main">Skip to content</a>
       <header className="teaser-masthead">
         <a className="teaser-brand" href="/" aria-label="Kiln home">
-          <img src="/assets/kiln/kiln-crucible-light.svg" alt="" width="28" height="31" />
+          <img src="/assets/kiln/kiln-crucible.svg" alt="" width="28" height="31" />
           <span>Kiln</span>
         </a>
         <span className="teaser-small">By Porto Labs</span>
@@ -43,8 +43,7 @@ export default function Page() {
       <main className="teaser-main" id="main">
         <div className="teaser-haze" aria-hidden="true" />
         <div className="teaser-copy">
-          <h1>One place<br />to make an ad.</h1>
-          <p>From brief to approval, with AI video models built for agency compliance and training rights you can review.</p>
+          <h1>Something is<br />taking shape.</h1>
           <div className="teaser-actions" id="interest">
             <a href="mailto:richard@portolabs.xyz?subject=Kiln%20interest" onClick={openRegistration} className="teaser-primary">
               Register your interest <span aria-hidden="true">↗</span>
@@ -82,5 +81,5 @@ export default function Page() {
 }
 
 export function Head() {
-  return <Seo title={title} description={description} path="/" themeColor="#101018" shareImage={{ path: '/images/kiln-teaser.png', alt: 'One place to make an ad. Kiln by Porto Labs, on an abstract violet field.' }} />
+  return <Seo title={title} description={description} path="/" themeColor="#f1f0ec" shareImage={{ path: '/images/kiln-teaser-white.png', alt: 'Something is taking shape. Kiln by Porto Labs.' }} />
 }
