@@ -119,7 +119,9 @@ export function mountArrival() {
   header.style.removeProperty('--intro-header-line');
   bottom.inert = false;
   controls.forEach(control => { control.inert = false; });
-  if (preference.matches || document.body.classList.contains('review-mode')) return;
+  // Keep the server-rendered headline and navigation visible on slow or failed downloads.
+  // Only zoom the device and hide the copy after its image can actually be painted.
+  if (!fullImage.complete || !fullImage.naturalWidth || preference.matches || document.body.classList.contains('review-mode')) return;
   const headerHeight = header.offsetHeight;
   const dockHeight = !dock || getComputedStyle(dock).display === 'none' ? 0 : dock.offsetHeight;
   const available = height - headerHeight - dockHeight;
@@ -172,6 +174,7 @@ export function mountArrival() {
  on(window,'scroll', schedulePaint, { passive: true });
  on(window,'resize', () => scheduleFit(), { passive: true });
  on(preference,'change', () => { dance?.cancel(); scheduleFit(true); });
+ on(fullImage,'load', () => scheduleFit(true));
  fit(); document.fonts.ready.then(() => scheduleFit(true));
  return ()=>{disposed=true;active=false;events.abort();cancelAnimationFrame(frame);cancelAnimationFrame(fitFrame);dance?.cancel();resetImage();};
 }
