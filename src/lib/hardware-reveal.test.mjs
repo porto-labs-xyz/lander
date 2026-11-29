@@ -25,14 +25,20 @@ test('the finish gallery chooses a detail source for the projected size and scre
   assert.equal(deviceSourceWidth(2592, 3), 6400)
 })
 
-test('the opening uses the full charcoal master as its only device image', () => {
+test('the opening uses a responsive priority image and a matching preload', () => {
   const { body } = JSON.parse(readFileSync(new URL('../content/index.json', import.meta.url)))
   const intro = body.slice(body.indexOf('<div class="intro-runway">'), body.indexOf('id="local"'))
   assert.ok(intro.includes('class="hero-box"'))
   const [, device] = intro.match(/<figure class="hero-device">([\s\S]*?)<\/figure>/)
   assert.equal((device.match(/<img\b/g) || []).length, 1)
-  assert.match(device, /src="\/assets\/kiln\/finishes\/charcoal-device-6400\.webp"/)
-  assert.doesNotMatch(device, /srcset=|data-render=|<source\b/)
+  assert.match(device, /loading="eager"/)
+  assert.match(device, /fetchpriority="high"/)
+  assert.doesNotMatch(device, /charcoal-device-6400|data-render=|<source\b/)
+  const seo = readFileSync(new URL('../components/Seo.jsx', import.meta.url), 'utf8')
+  const srcset = device.match(/srcset="([^"]+)"/)[1]
+  const sizes = device.match(/sizes="([^"]+)"/)[1]
+  assert.ok(seo.includes(`imageSrcSet="${srcset}"`))
+  assert.ok(seo.includes(`imageSizes="${sizes}"`))
   assert.ok(!intro.includes('data-finish-gallery'))
 })
 

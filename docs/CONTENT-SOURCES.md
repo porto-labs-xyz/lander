@@ -1,3 +1,15 @@
+## Homepage image delivery, 29 November 2026
+
+Richard requested faster loading of the main image on www.portolabs.xyz. The homepage now uses dedicated 1600 × 1920 and 3200 × 3840 WebP derivatives of the approved deep-charcoal master. They preserve its crop, transparency, casing, dark grille and leather handle. The original full-resolution finish masters remain available to the gallery and magnifier.
+
+The image is eager and high priority, with a `100vw` responsive source list shared by its head preload. This oversamples the settled device to retain close-up detail while bounding initial transfer and decode cost. It replaces the fixed 6400 × 7680 homepage download. Very large displays and the initial 9× material close-up have less fine texture than the original master; the full-resolution gallery remains the detail view.
+
+The headline, navigation and normal document flow remain visible while the image is pending or fails. The scroll close-up activates after a successful image load. Reduced motion retains the static composition.
+
+Reproduce the derivatives with libwebp: `cwebp -q 78 -m 6 -resize WIDTH 0 static/assets/kiln/finishes/charcoal-device-6400.webp -o static/assets/kiln/finishes/charcoal-hero-WIDTH.webp`, for widths 1600 and 3200. These are compression and resize exports, with no newly generated hardware. The homepage image and preload are in `src/content/index.json` and `src/components/Seo.jsx`; load readiness is handled in `src/lib/monument-arrival.mjs`.
+
+Validation: the production Gatsby build and 63 Node tests pass, including pending/failed image fallback and matching responsive preload checks. Local browser checks at 486 × 844 and 1440 × 1000 verified the close-up, skip-to-settled view, responsive source selection and matching preload. Physical iOS/Safari and throttled-network LCP are not measured. Release status is recorded in the PR. File sizes are transfer-payload measurements, not measured end-user load times. This change requires a production merge and release before it affects the public site.
+
 ## Keep the work close.
 
 On 26 November 2026, Richard restored “Keep the work close.” and its [original homepage layout](https://github.com/porto-labs-xyz/lander/commit/90b022ed). “Keep the” sits above the outline, “work” sits inside it, and “close.” sits below it on the right. The page title and [sharing card](../static/images/kiln-keep-the-work-close.png) use the restored headline.

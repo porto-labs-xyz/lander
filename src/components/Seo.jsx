@@ -23,7 +23,7 @@ export default function Seo({ title, description, path, hero = false }) {
     <link rel="canonical" href={url} />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512" />
     <link rel="preload" href="/assets/fonts/ABCMonumentGrotesk-Regular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-    {hero && <link rel="preload" as="image" href="/assets/kiln/finishes/charcoal-device-6400.webp" />}
+    {hero && <link rel="preload" as="image" href="/assets/kiln/finishes/charcoal-hero-1600.webp" imageSrcSet="/assets/kiln/finishes/charcoal-hero-1600.webp 1600w, /assets/kiln/finishes/charcoal-hero-3200.webp 3200w" imageSizes="100vw" fetchPriority="high" />}
     <meta property="og:type" content="website" />
     <meta property="og:url" content={`${sharingOrigin}${path}`} />
     <meta property="og:title" content={title} />
