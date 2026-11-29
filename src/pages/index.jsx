@@ -3,8 +3,8 @@ import Seo from '../components/Seo'
 import { bindEnquiryForm, consentText, signupEndpoint } from '../lib/enquiry-form.mjs'
 import '../styles/teaser.css'
 
-const title = 'Kiln | Something is taking shape.'
-const description = 'Something is taking shape at Porto Labs.'
+const title = 'Kiln | One place to make an ad.'
+const description = 'Kiln is building AI software for creative agencies to direct the shot, edit the cut and shape the music for short ads.'
 
 export default function Page() {
   const dialog = useRef(null)
@@ -41,9 +41,9 @@ export default function Page() {
         <span className="teaser-small">By Porto Labs</span>
       </header>
       <main className="teaser-main" id="main">
-        <div className="teaser-haze" aria-hidden="true" />
         <div className="teaser-copy">
-          <h1>Something is<br />taking shape.</h1>
+          <h1>One place to<br />make an ad.</h1>
+          <p>We’re building AI software for creative agencies to direct the shot, edit the cut and shape the music.</p>
           <div className="teaser-actions" id="interest">
             <a href="mailto:richard@portolabs.xyz?subject=Kiln%20interest" onClick={openRegistration} className="teaser-primary">
               Register your interest <span aria-hidden="true">↗</span>
@@ -51,6 +51,7 @@ export default function Page() {
             <a href="/book/" className="teaser-secondary">Book a call <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+        <img className="teaser-circle" src="/images/kiln-circle.webp" width="1050" height="890" alt="" />
       </main>
       <footer className="teaser-footer teaser-small">
         <span>Kiln / Porto Labs</span>
@@ -81,5 +82,5 @@ export default function Page() {
 }
 
 export function Head() {
-  return <Seo title={title} description={description} path="/" themeColor="#f1f0ec" shareImage={{ path: '/images/kiln-teaser-white.png', alt: 'Something is taking shape. Kiln by Porto Labs.' }} />
+  return <Seo title={title} description={description} path="/" themeColor="#f1f0ec" shareImage={{ path: '/images/kiln-agency-teaser.png', alt: 'Kiln. One place to make an ad. AI software for creative agencies.' }} />
 }

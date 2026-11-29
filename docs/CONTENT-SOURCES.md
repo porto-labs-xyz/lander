@@ -1,3 +1,7 @@
+## Agency teaser, 29 November 2026
+
+The Kiln teaser uses “One place to make an ad.” from the founder-supplied pre-seed deck cover. One sentence introduces shot direction, editing and music for creative agencies. Use the original blurred three-colour circle from the Ki0.1 slide on warm paper (#F1F0EC), with ink (#101112), yellow (#FDCD45), ABC Monument Grotesk and IBM Plex Mono. The sharing card uses the deck cover. Product wording describes work in development.
+
 ## Homepage image delivery, 29 November 2026
 
 Richard requested faster loading of the main image on www.portolabs.xyz. The homepage now uses dedicated 1600 × 1920 and 3200 × 3840 WebP derivatives of the approved deep-charcoal master. They preserve its crop, transparency, casing, dark grille and leather handle. The original full-resolution finish masters remain available to the gallery and magnifier.

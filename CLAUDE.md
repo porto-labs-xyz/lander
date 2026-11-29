@@ -4,7 +4,7 @@ The primary public website is https://letskiln.xyz. Verify production changes on
 
 ## Homepage direction, 29 November 2026
 
-Use a single-screen teaser headed “Something is taking shape.”, with warm white, ink and yellow from the Kiln deck. Keep the homepage and sharing card deliberately non-specific. Keep the Formspree registration and `/book/` routes and the privacy link. Keep existing direct hardware and About routes intact, but do not surface workstation specifications or imagery on the teaser or its sharing card. Richard explicitly authorised merging this redesign to `main`. This release supersedes the homepage design instructions below.
+The Kiln teaser uses “One place to make an ad.” from the founder-supplied pre-seed deck cover. One sentence introduces shot direction, editing and music for creative agencies. Use the original blurred three-colour circle from the Ki0.1 slide on warm paper (#F1F0EC), with ink (#101112), yellow (#FDCD45), ABC Monument Grotesk and IBM Plex Mono. The sharing card uses the deck cover. Keep registration, booking and privacy accessible from the teaser.
 
 ## Previous homepage headline, 26 November 2026
 
