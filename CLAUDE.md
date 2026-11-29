@@ -4,7 +4,7 @@ The primary public website is https://letskiln.xyz. Verify production changes on
 
 ## Homepage direction, 29 November 2026
 
-Use a single-screen, software-first teaser headed “One place to make an ad.” Keep the Formspree registration and `/book/` routes and the privacy link. Keep existing direct hardware and About routes intact, but do not surface workstation specifications or imagery on the teaser or its sharing card. Describe models as built for agency compliance with reviewable training rights; do not promise legal clearance for every output. Richard explicitly authorised merging this redesign to `main`. This release supersedes the homepage design instructions below.
+Use a single-screen teaser headed “Something is taking shape.”, with warm white, ink and yellow from the Kiln deck. Keep the homepage and sharing card deliberately non-specific. Keep the Formspree registration and `/book/` routes and the privacy link. Keep existing direct hardware and About routes intact, but do not surface workstation specifications or imagery on the teaser or its sharing card. Richard explicitly authorised merging this redesign to `main`. This release supersedes the homepage design instructions below.
 
 ## Previous homepage headline, 26 November 2026
 
