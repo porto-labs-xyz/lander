@@ -1,3 +1,7 @@
+## Kiln Studio privacy policy, 4 December 2026
+
+The website privacy page includes the Kiln Studio Privacy Policy below the existing website notice. The in-page link is `/privacy/#kiln-studio-privacy`. The text matches the [published Studio policy](https://kiln-studio-mu.vercel.app/privacy.html), maintained as `privacy.html` in the Kiln Studio repository at revision `d012480`. Update the two copies together when Studio’s data handling changes.
+
 ## Agency teaser, 29 November 2026
 
 The Kiln teaser uses “One place to make an ad.” from the founder-supplied pre-seed deck cover. One sentence introduces shot direction, editing and music for creative agencies. Use the original blurred three-colour circle from the Ki0.1 slide on warm paper (#F1F0EC), with ink (#101112), yellow (#FDCD45), ABC Monument Grotesk and IBM Plex Mono. The sharing card uses the deck cover. Richard supplied the positioning “compliant agentic software for global advertising agencies” as a description of what Kiln is building.
