@@ -1,6 +1,12 @@
+## Studio credit payment privacy alignment, 4 December 2026
+
+This proposed privacy update mirrors the complete Studio policy in `porto-labs-xyz/kiln-studio` at revision `f9347ccdaaabc58224cc2810750ea36888c25a47`, introduced by Studio PR #18. It includes five introductory generations, hashed provider-account identity, the persistent credit ledger, Stripe checkout, and payment/refund records. The mirrored text also includes the current Recraft processing notice. This is a draft aligned with the proposed payment implementation. Payments require credentials and live-activation checks, and this branch is not evidence of a production release.
+
+The in-page policy anchor remains `/privacy/#kiln-studio-privacy`. The website notice outside the Studio section is preserved. Validation compared all policy text and links against the owning Studio source after mapping its page title to h2 and section titles to h3.
+
 ## Kiln Studio privacy policy, 4 December 2026
 
-The website privacy page includes the Kiln Studio Privacy Policy below the existing website notice. The in-page link is `/privacy/#kiln-studio-privacy`. The text matches the [published Studio policy](https://kiln-studio-mu.vercel.app/privacy.html), maintained as `privacy.html` in the Kiln Studio repository at revision `d012480`. Update the two copies together when Studio’s data handling changes.
+The website privacy page includes the Kiln Studio Privacy Policy below the existing website notice. The in-page link is `/privacy/#kiln-studio-privacy`. The initial published notice mirrored Studio revision `d012480`. The proposed credit-payment alignment above records the newer owning source; review the [Studio policy](https://kiln-studio-mu.vercel.app/privacy.html) at release. Update the two copies together when Studio’s data handling changes.
 
 ## Agency teaser, 29 November 2026
 
