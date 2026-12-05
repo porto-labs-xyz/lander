@@ -80,9 +80,6 @@
 .teaser-actions a.teaser-primary { background: #fdcd45; border-color: #101112; color: #101112; }
 .teaser-actions a:hover { border-color: #101112; }
 .teaser-actions a.teaser-primary:hover { background: #f1f0ec; }
-#register-dialog.teaser-dialog { background: var(--paper, #f6f6f2); color: var(--ink, #141414); }
-#register-dialog.teaser-dialog::backdrop { background: rgba(16,17,18,.43); }
-#register-dialog.teaser-dialog h2 { font-size: clamp(2.15rem, 6vw, 3rem); max-width: 13ch; }
 @media (max-width: 620px) {
   body:has(.kiln-teaser) { padding-bottom: 0; }
   .teaser-actions { gap: 10px; }
