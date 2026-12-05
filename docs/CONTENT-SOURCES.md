@@ -1,3 +1,7 @@
+## Studio homepage button, 5 December 2026
+
+Richard requested a button labelled “Studio” on letskiln.xyz. The homepage action row links directly to `https://studio.letskiln.xyz/`, using the existing responsive button styling and an ordinary anchor that works before JavaScript loads. The hosted Studio README confirms this canonical URL. The destination returned HTTP 200 during implementation. Website release requires the usual production merge and deployment.
+
 ## Kiln Studio privacy policy, 4 December 2026
 
 The website privacy page includes the Kiln Studio Privacy Policy below the existing website notice. The in-page link is `/privacy/#kiln-studio-privacy`. The text matches the [published Studio policy](https://kiln-studio-mu.vercel.app/privacy.html), maintained as `privacy.html` in the Kiln Studio repository at revision `d012480`. Update the two copies together when Studio’s data handling changes.

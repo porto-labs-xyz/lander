@@ -48,6 +48,7 @@ export default function Page() {
             <a href="mailto:richard@portolabs.xyz?subject=Kiln%20interest" onClick={openRegistration} className="teaser-primary">
               Register your interest <span aria-hidden="true">↗</span>
             </a>
+            <a href="https://studio.letskiln.xyz/" className="teaser-secondary">Studio <span aria-hidden="true">↗</span></a>
             <a href="/book/" className="teaser-secondary">Book a call <span aria-hidden="true">↗</span></a>
           </div>
         </div>
