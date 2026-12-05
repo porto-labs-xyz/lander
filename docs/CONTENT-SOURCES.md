@@ -1,3 +1,7 @@
+## More Moments homepage, 5 December 2026
+
+Richard requested “More Moments” as the homepage headline and Studio as its sole action. The earlier agency teaser copy is preserved below as historical context. The Studio link leads to `https://studio.letskiln.xyz/`.
+
 ## Homepage email signup removal, 5 December 2026
 
 Richard requested removal of the homepage email updates or stay-in-touch action. Remove the “Register your interest” button, email fallback and signup dialog. The homepage now offers Studio as its primary button and Book a call as its secondary button. This proposal follows the merged Studio button change.

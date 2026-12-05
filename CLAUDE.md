@@ -2,7 +2,11 @@
 
 The primary public website is https://letskiln.xyz. Verify production changes on this domain and use it for public site links.
 
-## Homepage direction, 29 November 2026
+## Homepage direction, 5 December 2026
+
+Use “More Moments” as the homepage headline and Studio as its only action. The 29 November teaser direction below is retained as history.
+
+## Previous homepage direction, 29 November 2026
 
 The Kiln teaser uses “One place to make an ad.” from the founder-supplied pre-seed deck cover. One sentence introduces shot direction, editing and music for creative agencies. Use the original blurred three-colour circle from the Ki0.1 slide on warm paper (#F1F0EC), with ink (#101112), yellow (#FDCD45), ABC Monument Grotesk and IBM Plex Mono. The sharing card uses the deck cover. Keep registration, booking and privacy accessible from the teaser.
 
