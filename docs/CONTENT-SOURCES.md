@@ -1,3 +1,7 @@
+## Homepage email signup removal, 5 December 2026
+
+Richard requested removal of the homepage email updates or stay-in-touch action. Remove the “Register your interest” button, email fallback and signup dialog. The homepage now offers Studio as its primary button and Book a call as its secondary button. This proposal follows the merged Studio button change.
+
 ## Studio homepage button, 5 December 2026
 
 Richard requested a button labelled “Studio” on letskiln.xyz. The homepage action row links directly to `https://studio.letskiln.xyz/`, using the existing responsive button styling and an ordinary anchor that works before JavaScript loads. The hosted Studio README confirms this canonical URL. The destination returned HTTP 200 during implementation. Website release requires the usual production merge and deployment.
