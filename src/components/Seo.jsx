@@ -21,6 +21,7 @@ export default function Seo({ title, description, path, hero = false, themeColor
     <meta name="theme-color" content={themeColor} />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <link rel="canonical" href={url} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512" />
     <link rel="preload" href="/assets/fonts/ABCMonumentGrotesk-Regular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
     {hero && <link rel="preload" as="image" href="/assets/kiln/finishes/charcoal-hero-1600.webp" imageSrcSet="/assets/kiln/finishes/charcoal-hero-1600.webp 1600w, /assets/kiln/finishes/charcoal-hero-3200.webp 3200w" imageSizes="100vw" fetchPriority="high" />}
