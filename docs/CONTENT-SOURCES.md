@@ -1,3 +1,11 @@
+## Kiln bordered wordmark, 14 December 2026
+
+Richard chose the lowercase **kiln** wordmark as the Kiln logo and asked for it inside a bordered box, matching the outlined "minds." device on the About page. The word is ABC Monument Grotesk Bold at the tracking the Studio top bar uses, where the k's arm and leg meet the i's stem; all four letters are one outline, so the join never shows a seam. The rule and the letters are a single path, so the logo is one colour and the box stays open: the page shows through it.
+
+Two painted versions carry it. [Ink logo](../static/assets/kiln/kiln-logo.svg) sits on paper grounds, [paper logo](../static/assets/kiln/kiln-logo-light.svg) on ink grounds. This is the only logo the site uses, in headers, footers and the About seal alike. The k on its own is reserved for the browser tab: the [SVG favicon](../static/favicon.svg) inverts with `prefers-color-scheme` and [favicon.png](../static/favicon.png) is the painted fallback and manifest icon. The earlier knocked-out block and the standalone k asset were removed with this change.
+
+The crucible SVGs stay in the repository as provenance for the 26 November entry below, but no page uses them. Monument Grotesk is a Dinamo typeface; its licence should be confirmed to cover logotype use before print or merchandise. Social cards were not regenerated: the homepage card is the colour artwork and the default card is the hardware photograph, so neither carried the old mark.
+
 ## More Moments homepage, 5 December 2026
 
 Richard requested “More Moments” as the homepage headline and Studio as its sole action. The earlier agency teaser copy is preserved below as historical context. The Studio link leads to `https://studio.letskiln.xyz/`.
