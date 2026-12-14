@@ -8,7 +8,13 @@ Removed from `about.json`: the principles section ("Making is the point." and th
 
 The footer gains a `quiet` variant in `monument.css`: paper ground and a hairline rule instead of the ink band, so a single line does not need a dark slab under it. The header logo's `width` and `height` attributes catch up with the 64px CSS width they were already being drawn at.
 
-Kept: `/hardware/`, `/products/one`, `/privacy` and the homepage teaser, all unchanged. The mobile menu still links to them.
+Richard then asked for `/hardware/`, `/products/one` and `/privacy` to go. Those pages and their content files are deleted, along with the Atelier and Rack redirects to Hardware, the `HardwareRedirect` component and the two unused content components that still pointed at them. The site is now three routes: the homepage teaser, `/about` and `/book/`. Every link on About resolves: `/`, `/about`, `/book/` and Studio.
+
+The teaser footer's privacy link becomes the same copyright line, and the contact form's note drops its privacy link while keeping "Just a reply. No mailing list."
+
+`index.json`, `finish-viewer.mjs` and `one-hardware.mjs` stay: no page uses them, but `hardware-reveal.test.mjs` reads them.
+
+**Open compliance point.** The contact dialog still posts name, email and message to Formspree, and `/book/` still books calls, so the site still collects personal data with no privacy notice anywhere. This needs a decision before release: restore a minimal privacy page, or remove the contact form and booking route too.
 
 ## White ground and a single Studio action, 14 December 2026
 

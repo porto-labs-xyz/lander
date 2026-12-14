@@ -27,7 +27,7 @@ export default function Page() {
       </main>
       <footer className="teaser-footer teaser-small">
         <span>Kiln / Porto Labs</span>
-        <a href="/privacy/">Privacy</a>
+        <span>© Porto Labs Ltd, United Kingdom</span>
       </footer>
     </div>
   )
