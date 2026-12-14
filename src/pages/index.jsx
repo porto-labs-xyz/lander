@@ -11,7 +11,7 @@ export default function Page() {
       <a className="skip" href="#main">Skip to content</a>
       <header className="teaser-masthead">
         <a className="teaser-brand" href="/" aria-label="Kiln home">
-          <img src="/assets/kiln/kiln-logo.svg" alt="" width="53" height="35" />
+          <img src="/assets/kiln/kiln-logo.svg" alt="" width="46" height="28" />
         </a>
         <span className="teaser-small">By Porto Labs</span>
       </header>
@@ -34,5 +34,5 @@ export default function Page() {
 }
 
 export function Head() {
-  return <Seo title={title} description={description} path="/" themeColor="#f1f0ec" shareImage={{ path: '/images/kiln-circle.webp', alt: 'Kiln colour artwork.' }} />
+  return <Seo title={title} description={description} path="/" themeColor="#ffffff" shareImage={{ path: '/images/kiln-circle.webp', alt: 'Kiln colour artwork.' }} />
 }

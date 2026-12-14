@@ -1,7 +1,7 @@
 import React from 'react'
 import { graphql, useStaticQuery } from 'gatsby'
 
-export default function Seo({ title, description, path, hero = false, themeColor = "#f6f6f2", shareImage }) {
+export default function Seo({ title, description, path, hero = false, themeColor = "#ffffff", shareImage }) {
   const { site } = useStaticQuery(graphql`
     query KilnSharingMetadata {
       site {
