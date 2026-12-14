@@ -8,7 +8,7 @@ Each live page now carries one action, a Studio link to `https://studio.letskiln
 
 Copy changed where it promised an inbox and would otherwise sit above a Studio button: the About pilot section ("03 / start in Studio", "Start in Studio.", "Direct the shot. Edit the cut. Shape the music."), the Hardware closing section ("Make it in Studio.") and the One reservation section ("Start. In Studio."). The One hero loses its register button and keeps its price.
 
-The About hero mark grows to `min(27vw, 330px)`, bottom aligned to fill the right half without crowding it.
+The About hero's right half carries the Studio action rather than a mark, bottom aligned with the copy, and the header logo grows to 64px wide (52px on mobile). Studio therefore appears twice on About, in the hero and again in the closing section, both going to the same place.
 
 Atelier, Rack and the old index content were left alone: Atelier and Rack are redirects to Hardware, and `index.json` only feeds a test.
 
