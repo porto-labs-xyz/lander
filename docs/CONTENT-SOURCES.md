@@ -1,3 +1,17 @@
+## White ground and a single Studio action, 14 December 2026
+
+Richard asked for the site on an Apple white ground, the green band removed, the About logo enlarged to fill the right of the hero, and one button per page: Studio.
+
+The paper token moves from `#f6f6f2` to `#ffffff`, the teaser ground from `#f1f0ec` to `#ffffff`, and the eucalyptus and blush section grounds to the same white. Those two colours stay defined and are still used for small accents; only the section fields changed. Ink sections and footers stay dark. `theme-color` follows the ground.
+
+Each live page now carries one action, a Studio link to `https://studio.letskiln.xyz/`. The header "register interest" button and the mobile dock are gone, and the mobile menu's primary action is Studio. Contact and privacy stay reachable from the footer on every page, and the privacy page keeps its own contact action because that is what the page is for. The register dialog and its Formspree endpoint stay in the markup; nothing triggers the dialog on About, Hardware or One any more.
+
+Copy changed where it promised an inbox and would otherwise sit above a Studio button: the About pilot section ("03 / start in Studio", "Start in Studio.", "Direct the shot. Edit the cut. Shape the music."), the Hardware closing section ("Make it in Studio.") and the One reservation section ("Start. In Studio."). The One hero loses its register button and keeps its price.
+
+The About hero mark grows to `min(34vw, 420px)`, bottom aligned to fill the right half.
+
+Atelier, Rack and the old index content were left alone: Atelier and Rack are redirects to Hardware, and `index.json` only feeds a test.
+
 ## Kiln bordered wordmark, 14 December 2026
 
 Richard chose the lowercase **kiln** wordmark as the Kiln logo, reversed out of a solid bordered plate, carrying over the treatment the k square had. The word is ABC Monument Grotesk Bold at the tracking the Studio top bar uses, where the k's arm and leg meet the i's stem; all four letters are one outline, so the join never shows a seam. The letters are transparent holes in the plate, so the page shows through them and the word is always the ground it sits on. The plate holds in close to the letters: Richard asked for no border around the edge, so the margin is just enough to keep the word off the cut.

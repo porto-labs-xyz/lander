@@ -34,5 +34,5 @@ export default function Page() {
 }
 
 export function Head() {
-  return <Seo title={title} description={description} path="/" themeColor="#f1f0ec" shareImage={{ path: '/images/kiln-circle.webp', alt: 'Kiln colour artwork.' }} />
+  return <Seo title={title} description={description} path="/" themeColor="#ffffff" shareImage={{ path: '/images/kiln-circle.webp', alt: 'Kiln colour artwork.' }} />
 }
