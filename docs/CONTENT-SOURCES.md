@@ -1,3 +1,15 @@
+## About reduced to one screen, 14 December 2026
+
+Richard asked for the About page to be the hero and nothing else, with a Porto Labs copyright at the foot.
+
+What remains: the header, the mobile menu, the `about Kiln` and `Built by Porto Labs.` line, the "Independent minds." hero with its sentence and the Studio action, and a quiet footer reading "© Porto Labs Ltd, United Kingdom". The page is one screen with no scroll at 1280x800.
+
+Removed from `about.json`: the principles section ("Making is the point." and the three numbered articles), the `<!-- team section -->` placeholder that `MonumentPage` filled from `src/content/co-founders`, the closing Studio section, the full footer with its navigation, and the orphaned register and compare dialogs. The contact dialog stays because the mobile menu still opens it. `src/content/co-founders` is untouched and no longer reaches this page.
+
+The footer gains a `quiet` variant in `monument.css`: paper ground and a hairline rule instead of the ink band, so a single line does not need a dark slab under it. The header logo's `width` and `height` attributes catch up with the 64px CSS width they were already being drawn at.
+
+Kept: `/hardware/`, `/products/one`, `/privacy` and the homepage teaser, all unchanged. The mobile menu still links to them.
+
 ## White ground and a single Studio action, 14 December 2026
 
 Richard asked for the site on an Apple white ground, the green band removed, the About logo enlarged to fill the right of the hero, and one button per page: Studio.
