@@ -48,7 +48,7 @@
   line-height: 1.5;
 }
 .about-hero-bottom { margin-top: clamp(2rem, 5vw, 4rem); align-items: end; }
-.about-mark { width: 3.4rem; }
+.about-mark { width: 2.9rem; }
 .principles { background: var(--eucalyptus); }
 .team { background: var(--paper); }
 .team .founder { padding-block: 1.5rem 2rem; }

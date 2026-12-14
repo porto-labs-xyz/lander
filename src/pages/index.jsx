@@ -11,7 +11,7 @@ export default function Page() {
       <a className="skip" href="#main">Skip to content</a>
       <header className="teaser-masthead">
         <a className="teaser-brand" href="/" aria-label="Kiln home">
-          <img src="/assets/kiln/kiln-logo.svg" alt="" width="53" height="35" />
+          <img src="/assets/kiln/kiln-logo.svg" alt="" width="46" height="28" />
         </a>
         <span className="teaser-small">By Porto Labs</span>
       </header>
