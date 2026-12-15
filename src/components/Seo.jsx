@@ -11,8 +11,8 @@ export default function Seo({ title, description, path, hero = false, themeColor
   `)
   const { siteUrl, sharingOrigin } = site.siteMetadata
   const url = `${siteUrl}${path}`
-  const image = `${sharingOrigin}${shareImage?.path ?? "/images/kiln-keep-the-work-close.png"}`
-  const imageAlt = shareImage?.alt ?? '“Keep the work close.” beside a charcoal Kiln One workstation with a leather handle.'
+  const image = `${sharingOrigin}${shareImage?.path ?? "/images/kiln-share-independent-minds.png"}`
+  const imageAlt = shareImage?.alt ?? '“Independent minds.” beside the Kiln wordmark on white.'
   return <>
     <html lang="en" />
     <title>{title}</title>
