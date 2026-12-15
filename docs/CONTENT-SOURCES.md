@@ -8,9 +8,11 @@ The "Independent minds." page is now letskiln.xyz itself. The More Moments tease
 
 The menu loses its KilnOS and about entries, which now both lead to the page they are on, and keeps contact and Studio. `src/styles/teaser.css` is deleted with the teaser markup. `/images/kiln-circle.webp` stays as the sharing image.
 
+The hero sentence reads "We’re building Kiln for creatives who want to shape their tools as carefully as they work.", changed from "studios that want ... as carefully as their work" on 15 December.
+
 The page keeps the `about Kiln` eyebrow exactly as approved in the reference screenshot, even though the page is no longer a sub-page.
 
-The sharing card becomes [kiln-share-independent-minds.png](../static/images/kiln-share-independent-minds.png), 1200x630, drawn from the page itself: the wordmark, "Independent" and the outlined "minds.", the sentence and the domain, in Monument Grotesk on white. It replaces the colour artwork on the home page and the Kiln One photograph as the default in `Seo.jsx`.
+The sharing card becomes [kiln-share-independent-minds.png](../static/images/kiln-share-independent-minds.png), 1200x630, drawn from the page itself: the wordmark, "Independent" and the outlined "minds.", the sentence ("Kiln for creatives who want to shape their tools as carefully as they work.") and the domain, in Monument Grotesk on white. It replaces the colour artwork on the home page and the Kiln One photograph as the default in `Seo.jsx`.
 
 The artwork was a WebP while `og:image:type` claimed `image/png`. WhatsApp does not render WebP cards, so the link preview fell back to no image. The card is now a real PNG at 32 KB, which satisfies WhatsApp, Slack, iMessage and X alike, and the declared type is finally true. WhatsApp caches previews by URL, so the new filename also sidesteps the stale cache.
 
