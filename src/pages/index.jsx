@@ -1,38 +1,20 @@
 import React from 'react'
+import MonumentPage from '../components/MonumentPage'
 import Seo from '../components/Seo'
-import '../styles/teaser.css'
-
-const title = 'Kiln | More Moments'
-const description = 'Kiln is building compliant agentic software for global advertising agencies to direct the shot, edit the cut and shape the music for short ads.'
+import content from '../content/home.json'
 
 export default function Page() {
-  return (
-    <div className="kiln-teaser" id="top">
-      <a className="skip" href="#main">Skip to content</a>
-      <header className="teaser-masthead">
-        <a className="teaser-brand" href="/" aria-label="Kiln home">
-          <img src="/assets/kiln/kiln-logo.svg" alt="" width="46" height="28" />
-        </a>
-        <span className="teaser-small">By Porto Labs</span>
-      </header>
-      <main className="teaser-main" id="main">
-        <div className="teaser-copy">
-          <h1>More Moments</h1>
-          <p>We’re building compliant agentic software for global advertising agencies to direct the shot, edit the cut and shape the music.</p>
-          <div className="teaser-actions">
-            <a href="https://studio.letskiln.xyz/" className="teaser-primary">Studio <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <img className="teaser-circle" src="/images/kiln-circle.webp" width="1050" height="890" alt="" />
-      </main>
-      <footer className="teaser-footer teaser-small">
-        <span>Kiln / Porto Labs</span>
-        <span>© Porto Labs Ltd, United Kingdom</span>
-      </footer>
-    </div>
-  )
+  return <MonumentPage content={content} />
 }
 
 export function Head() {
-  return <Seo title={title} description={description} path="/" themeColor="#ffffff" shareImage={{ path: '/images/kiln-circle.webp', alt: 'Kiln colour artwork.' }} />
+  return (
+    <Seo
+      title={content.title}
+      description={content.description}
+      path="/"
+      hero={false}
+      shareImage={{ path: '/images/kiln-circle.webp', alt: 'Kiln colour artwork.' }}
+    />
+  )
 }
