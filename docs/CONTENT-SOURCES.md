@@ -1,3 +1,15 @@
+## Independent minds becomes the site, 15 December 2026
+
+The "Independent minds." page is now letskiln.xyz itself. The More Moments teaser is retired.
+
+`src/content/about.json` is renamed `src/content/home.json`, its path becomes `/`, its title becomes "Kiln | Independent minds." and its description is the one the teaser used, which describes the company rather than the retired founders and hardware page. `src/pages/index.jsx` renders it through `MonumentPage`, keeping the colour artwork as the sharing image.
+
+`/about/` stays as a redirect to `/` so existing links and anything already indexed keep working: a client-side `navigate` on mount, a `0; url=/` refresh for anyone without JavaScript, and a visible line with a plain link as the fallback. Its canonical and title point at `/`.
+
+The menu loses its KilnOS and about entries, which now both lead to the page they are on, and keeps contact and Studio. `src/styles/teaser.css` is deleted with the teaser markup. `/images/kiln-circle.webp` stays as the sharing image.
+
+The page keeps the `about Kiln` eyebrow exactly as approved in the reference screenshot, even though the page is no longer a sub-page.
+
 ## About reduced to one screen, 14 December 2026
 
 Richard asked for the About page to be the hero and nothing else, with a Porto Labs copyright at the foot.
