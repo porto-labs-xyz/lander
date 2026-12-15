@@ -10,6 +10,10 @@ The menu loses its KilnOS and about entries, which now both lead to the page the
 
 The page keeps the `about Kiln` eyebrow exactly as approved in the reference screenshot, even though the page is no longer a sub-page.
 
+The sharing card becomes [kiln-share-independent-minds.png](../static/images/kiln-share-independent-minds.png), 1200x630, drawn from the page itself: the wordmark, "Independent" and the outlined "minds.", the sentence and the domain, in Monument Grotesk on white. It replaces the colour artwork on the home page and the Kiln One photograph as the default in `Seo.jsx`.
+
+The artwork was a WebP while `og:image:type` claimed `image/png`. WhatsApp does not render WebP cards, so the link preview fell back to no image. The card is now a real PNG at 32 KB, which satisfies WhatsApp, Slack, iMessage and X alike, and the declared type is finally true. WhatsApp caches previews by URL, so the new filename also sidesteps the stale cache.
+
 ## About reduced to one screen, 14 December 2026
 
 Richard asked for the About page to be the hero and nothing else, with a Porto Labs copyright at the foot.
