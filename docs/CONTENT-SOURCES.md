@@ -1,3 +1,9 @@
+## Phone backgrounds, 22 December 2026
+
+Richard asked for a page where anyone can download the two Kiln phone backgrounds for fun, with a little promotion and a Kiln Studio button at the bottom. It lives at `/phone/`, from `src/content/phone.mjs`, and borrows the home page's header, menu, footer and contact dialog. Nothing links to it from the home page yet.
+
+The files are [kiln-checkmate-bold.png](../static/assets/phone/kiln-checkmate-bold.png) and [kiln-checkmate.png](../static/assets/phone/kiln-checkmate.png), 1320x2868, copied unchanged from Dropbox at `porto-executive/kiln-design/Phone Fun`. The previews are the full-size files, so press-and-hold on a phone saves the original. The Studio line is shortened from the home page mission.
+
 ## Inter Tight logo and headlines, 22 December 2026
 
 Richard asked for the Kiln logo everywhere, here and in Studio, to use the lettering on the cover of the Kiln Shop deck, and for the headline style under it to be used where it is needed.
