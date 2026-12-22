@@ -35,8 +35,8 @@
 :is(#enquiry-dialog, #register-dialog, #compare-dialog) h2 {
   margin: .8rem 2rem 1rem 0;
   color: var(--ink-strong);
-  font: 500 clamp(2.6rem, 5vw, 4.15rem)/1 var(--sans);
-  letter-spacing: -.05em;
+  font: 800 clamp(2.6rem, 5vw, 4.15rem)/1 var(--display);
+  letter-spacing: var(--tracking-headline);
 }
 :is(#enquiry-dialog, #register-dialog, #compare-dialog) > p {
   max-width: 45ch;

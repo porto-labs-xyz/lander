@@ -21,8 +21,8 @@
 .about-hero h1 {
   margin: 0;
   color: var(--ink-strong);
-  font: 700 clamp(3.6rem, 8.5vw, 9rem)/.98 var(--sans);
-  letter-spacing: -.055em;
+  font: 800 clamp(3.6rem, 8.5vw, 9rem)/.98 var(--display);
+  letter-spacing: var(--tracking-headline);
 }
 .hardware-intro h1 span,
 .about-hero h1 span {
