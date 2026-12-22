@@ -14,7 +14,7 @@ export function Head() {
       description={content.description}
       path="/"
       hero={false}
-      shareImage={{ path: '/images/kiln-share-independent-minds.png', alt: '“Independent minds.” beside the Kiln wordmark on white.' }}
+      shareImage={{ path: '/images/kiln-share-independent-minds-v2.png', alt: '“Independent minds.” beside the Kiln wordmark on white.' }}
     />
   )
 }

@@ -1,3 +1,15 @@
+## Inter Tight logo and headlines, 22 December 2026
+
+Richard asked for the Kiln logo everywhere, here and in Studio, to use the lettering on the cover of the Kiln Shop deck, and for the headline style under it to be used where it is needed.
+
+The logo is now the lowercase word kiln in Inter Tight ExtraBold at -0.045em, where the k's arm and leg join the i's stem. The letters are drawn outlines, cut out of the same solid plate, with even margins on all four sides. [Ink plate](../static/assets/kiln/kiln-logo.svg) and [paper plate](../static/assets/kiln/kiln-logo-light.svg) keep their names and uses. The [SVG favicon](../static/favicon.svg) and its [painted fallback](../static/favicon.png) carry the k from the same face. Studio uses the same outlines.
+
+Headlines take the same face, weight 800 at -0.035em, through `--display` in `panel-tokens.css`: "Independent minds.", "Book a call" and the contact dialog's "Let’s talk.". Running text stays in ABC Monument Grotesk and labels in IBM Plex Mono.
+
+The sharing card is redrawn with both, as [kiln-share-independent-minds-v2.png](../static/images/kiln-share-independent-minds-v2.png). The new filename sidesteps cached previews.
+
+[Inter Tight](https://github.com/rsms/inter-tight) is served from `/assets/fonts/InterTight-ExtraBold.woff2`, the Latin subset packaged by `@fontsource/inter-tight` 5.3.1, under the [SIL Open Font License 1.1](../static/assets/fonts/InterTight-LICENSE.txt). This supersedes the ABC Monument Grotesk wordmark of 14 December below.
+
 ## Independent minds becomes the site, 15 December 2026
 
 The "Independent minds." page is now letskiln.xyz itself. The More Moments teaser is retired.
@@ -12,7 +24,7 @@ The hero sentence reads "We’re building Kiln for creatives who want to shape t
 
 The page keeps the `about Kiln` eyebrow exactly as approved in the reference screenshot, even though the page is no longer a sub-page.
 
-The sharing card becomes [kiln-share-independent-minds.png](../static/images/kiln-share-independent-minds.png), 1200x630, drawn from the page itself: the wordmark, "Independent" and the outlined "minds.", the sentence ("Kiln for creatives who want to shape their tools as carefully as they work.") and the domain, in Monument Grotesk on white. It replaces the colour artwork on the home page and the Kiln One photograph as the default in `Seo.jsx`.
+The sharing card becomes `kiln-share-independent-minds.png` (since replaced by v2), 1200x630, drawn from the page itself: the wordmark, "Independent" and the outlined "minds.", the sentence ("Kiln for creatives who want to shape their tools as carefully as they work.") and the domain, in Monument Grotesk on white. It replaces the colour artwork on the home page and the Kiln One photograph as the default in `Seo.jsx`.
 
 The artwork was a WebP while `og:image:type` claimed `image/png`. WhatsApp does not render WebP cards, so the link preview fell back to no image. The card is now a real PNG at 32 KB, which satisfies WhatsApp, Slack, iMessage and X alike, and the declared type is finally true. WhatsApp caches previews by URL, so the new filename also sidesteps the stale cache.
 
