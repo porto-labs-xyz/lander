@@ -1,3 +1,15 @@
+## Spy-hole logo and Try Kiln, 27 December 2026
+
+Richard asked for letskiln.xyz to use the spy-hole logo, front and centre, with a more impactful button under it that reads "Try Kiln".
+
+The spy-hole logo is the Inter Tight ExtraBold wordmark below with its outlines unchanged, except that the dot of the i is a round ember dot (`#e2301d`, centre 757.35 185.85, radius 83.25) in place of the cut-out. Richard chose it on 24 December; the masters are in Dropbox at `porto-executive/kiln-design/logo-rm/spy-hole`. [Ink plate](../static/assets/kiln/kiln-logo.svg) and [paper plate](../static/assets/kiln/kiln-logo-light.svg) keep their names and uses. The k favicon has no dot and is unchanged.
+
+The home page is now two stacked blocks of the same width: the logo, then the button in the same ember. "Independent minds." and the mission sentence stay, smaller, under them. The "about Kiln" and "Built by Porto Labs." labels are gone; the footer still credits Porto Labs. The small header logo is hidden on the home page only. The dot glows slowly and holds still for anyone who asks for reduced motion. Styles are in `src/styles/home.css`.
+
+"Try Kiln Studio" becomes "Try Kiln" in the home menu and on `/phone/` too. All of them still open studio.letskiln.xyz.
+
+The sharing card is redrawn as [kiln-share-spy-hole.png](../static/images/kiln-share-spy-hole.png), under a new filename to sidestep cached previews.
+
 ## Phone backgrounds, 22 December 2026
 
 Richard asked for a page where anyone can download the two Kiln phone backgrounds for fun, with a little promotion and a Kiln Studio button at the bottom. It lives at `/phone/`, from `src/content/phone.mjs`, and borrows the home page's header, menu, footer and contact dialog. Nothing links to it from the home page yet.

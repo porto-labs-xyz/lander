@@ -1,0 +1,52 @@
+/* Home: the spy-hole logo and one button, stacked as two blocks of the same width. */
+.kiln-hero {
+  --ember: #e2301d;
+  --ember-deep: #a81c10;
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - 86px - 100px);
+  padding-block: 24px 40px;
+}
+.kiln-hero-stack { width: min(100%, 620px, 72svh); }
+.kiln-hero-logo { display: block; width: 100%; height: auto; }
+.kiln-hero-ember { fill: var(--ember); animation: kiln-ember 2.6s ease-in-out infinite; }
+.kiln-hero-try {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding: .3em .2em .34em;
+  background: var(--ember);
+  color: #fff;
+  font: 800 clamp(48px, 8.4svh, 84px)/1 var(--display);
+  letter-spacing: -.045em;
+  transition: background-color .16s ease-out, transform .16s ease-out;
+}
+.kiln-hero-try:active { transform: scale(.985); }
+.kiln-hero-try:focus-visible { outline: 3px solid #101112; outline-offset: 4px; }
+@media (hover: hover) { .kiln-hero-try:hover { background: #101112; } }
+.kiln-hero h1 { margin-top: 28px; color: #101112; font: 800 24px/1.1 var(--display); letter-spacing: -.03em; }
+.kiln-hero p { margin-top: 8px; max-width: 46ch; color: var(--muted); font-size: 17px; line-height: 1.45; }
+
+/* The logo is the page, so the small one in the header steps aside here only. */
+.site-header:has(~ main .kiln-hero) { border-bottom-color: transparent; }
+.site-header:has(~ main .kiln-hero) .brand { visibility: hidden; }
+
+@keyframes kiln-ember { 50% { fill: var(--ember-deep); } }
+
+@media (max-width: 760px) {
+  .kiln-hero { min-height: calc(100svh - 70px - 104px - 62px); padding-block: 8px 32px; }
+  .kiln-hero-stack { width: min(100%, 460px); }
+  .kiln-hero-try { margin-top: 10px; font-size: clamp(52px, 17vw, 76px); }
+  .kiln-hero h1 { margin-top: 24px; font-size: 22px; }
+  .kiln-hero p { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kiln-hero-ember { animation: none; }
+  .kiln-hero-try { transition: none; }
+}
+
+/* The same button in the menu. */
+.menu-bottom .action.primary { justify-content: center; padding: 14px 18px 16px; border: 0; background: #e2301d; font: 800 40px/1 var(--display); letter-spacing: -.045em; }
+.menu-bottom .action.primary .square { display: none; }
