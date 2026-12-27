@@ -48,5 +48,5 @@
 }
 
 /* The same button in the menu. */
-.menu-bottom .action.primary { justify-content: center; padding: 14px 18px 16px; border: 0; background: #e2301d; font: 800 40px/1 var(--display); letter-spacing: -.045em; }
-.menu-bottom .action.primary .square { display: none; }
+.mobile-menu .menu-bottom a.action.primary { justify-content: center; padding: 14px 18px 16px; border: 0; background: #e2301d; font: 800 40px/1 var(--display); letter-spacing: -.045em; }
+.mobile-menu .menu-bottom a.action.primary .square { display: none; }
