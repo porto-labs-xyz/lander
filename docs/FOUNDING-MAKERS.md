@@ -44,7 +44,7 @@ The opening is a real pottery kiln at full heat, looking down on a bowl inside i
 | [Mirror ball](../static/assets/founding/disco.webp) | Ramin Talebi | https://unsplash.com/photos/disco-ball-with-red-light-trails-hs4L9RTKq1w |
 
 | [Film camera](../static/assets/founding/camera.webp) | Levi Stute | https://unsplash.com/photos/a-red-light-shines-on-a-camera-in-a-dark-room-TmNiKKhopR0 |
-| [Club](../static/assets/founding/club.webp) | Aleksandr Popov | https://unsplash.com/photos/people-silhouettes-in-red-light-R25Q-pAUeY8 |
+| [Drinks](../static/assets/founding/drinks.webp), for Celebrate | Made with Recraft V4.1 on 28 December, grain added | Richard wanted a bratty party-drinks picture here, not the club crowd |
 | [Projector](../static/assets/founding/projector.webp), mirrored | Jeremy Yap | https://unsplash.com/photos/J39X2xX_8CQ |
 | [Cups on kiln bricks](../static/assets/founding/cups.webp) | Viviane Okubo | https://unsplash.com/photos/assorted-pottery-2ZnkIsutb4g |
 | [Embers](../static/assets/founding/embers.webp) | Alican Leblebici | https://unsplash.com/photos/glowing-hot-embers-and-coals-in-a-fire-5w2hjEJ06b0 |
