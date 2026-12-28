@@ -68,7 +68,7 @@ Added on 28 December. Richard asked for the packs and pricing to be loud and cle
 - Fee from $1 to $500, paid when the pack is bought, 7-day return of an unused pack, the painting charge: the seller agreement and the pack addendum.
 - The example uses a $2 fee. A Maker's share is fee x pictures x (1 - discount), then 80% after the first 3 months.
 - A generation is one new picture, so the page says pictures, not films.
-- Richard also asked to say the limit is "guaranteed, verifiable, and built in at the AI model level". The page does not say that. In kiln-studio the count is kept by the shop's server, and nothing lets a Maker verify it. Add those words only once they are true and can be shown. He then mentioned a public GraphQL API for licences and usage, due within two weeks, and decided the page should not commit to it yet.
+- Richard also asked to say the limit is "guaranteed, verifiable, and built in at the AI model level". The page does not say that. In kiln-studio the count is kept by the shop's server, and nothing lets a Maker verify it. Add those words only once they are true and can be shown. He then mentioned a public GraphQL API for licences and usage, due within two weeks, and first decided the page should not commit to it. Minutes later he asked for it to go in, in the present tense: the limit is guaranteed and verifiable through a public GraphQL API, which he said would be live within the hour. The page says the API "is opening" and gives no date or address. Change it to say the API is live, with its address, once it is.
 
 ## NVIDIA Inception
 
