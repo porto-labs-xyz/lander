@@ -6,11 +6,12 @@ const offer = [
   ['You keep everything you sell for, to begin with.', 'Kiln takes no fee for 3 months. After that you keep 80% and Kiln keeps 20%.'],
   ['Listing is always free for you.', 'So is training your characters and listing your packs. That doesn’t change after 3 months.'],
   ['You work with the founder.', 'Richard will collaborate with you on code, and on feature ideas made just for you.'],
+  ['Parties and dinners in London.', 'You’re invited to private evenings at places like Kensington Roof Gardens and The Mandrake Hotel, where we’re members. It’s our time to get together, talk and celebrate what we’ve achieved.'],
   ['NVIDIA Inception events.', 'You’re invited to private networking events.'],
-  ['24/7 support.', 'Ask for help at any time, day or night.'],
+  ['24/7 support on Telegram.', 'Message us at any time, day or night.'],
   ['Something to post, if you want.', 'Kiln social media assets and accolades, should you ever want to talk about it.'],
   ['You go in first.', 'Kiln Shop isn’t open yet. Founding Makers bring their characters in before everyone else.'],
-  ['You stay close.', 'Discounts and private gatherings carry on for good.'],
+  ['Discounts, for good.', 'They don’t stop after 3 months.'],
 ]
 
 const steps = [
@@ -104,8 +105,8 @@ const inputs = [
 
 const main = `<main id="main" class="fm">
 <p class="fm-inception"><a class="inception-membership" href="https://www.nvidia.com/en-gb/startups/"><img src="/assets/kiln/nvidia-inception.png" width="1168" height="404" alt="" decoding="async"><span>Proud to be part of NVIDIA Inception.</span></a></p>
-<section class="fm-hero" aria-labelledby="fm-title"><picture><source media="(max-width: 760px)" srcset="/assets/founding/table-phone.webp" width="900" height="1700"><img src="/assets/founding/table.webp" width="1024" height="1024" alt="A red cocktail with a lipstick kiss on the glass, spilling onto a scratched metal table beside a half-drunk martini." fetchpriority="high"></picture><div class="fm-hero-words"><h1 id="fm-title">Earn from your characters.</h1><p>Kiln is an AI-native creator marketplace. You set the fee, and other creators pay it to put your character in their films.</p><a class="fm-action" href="#apply">Become a Founding Maker <span class="square" aria-hidden="true"></span></a></div></section>
-<section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><figure class="fm-character"><img src="/assets/founding/mara-ring.webp" width="720" height="1280" alt="A young woman with bleached hair, looking down as she fastens her lip ring." loading="lazy" decoding="async"><figcaption>Mara, a character made in Kiln.</figcaption></figure></section>
+<section class="fm-hero" aria-labelledby="fm-title"><picture><source media="(max-width: 760px)" srcset="/assets/founding/kiln-phone.webp" width="900" height="1700"><img src="/assets/founding/kiln.webp" width="1400" height="1400" alt="Looking down into a pottery kiln at full heat, with a bowl glowing red inside." fetchpriority="high"></picture><div class="fm-hero-words"><h1 id="fm-title">Earn from your characters.</h1><p>Kiln is an AI-native creator marketplace. You set the fee, and other creators pay it to put your character in their films.</p><a class="fm-action" href="#apply">Become a Founding Maker <span class="square" aria-hidden="true"></span></a></div></section>
+<section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><img src="/assets/founding/disco.webp" width="1218" height="1120" alt="A mirror ball throwing red and gold light across a dark club." loading="lazy" decoding="async"></section>
 ${topic('benefits', 'Your benefits.', 'What you get as a Founding Maker. It’s a seat at the table, for the first 25 creators on Kiln.', offer)}
 <section class="fm-section" aria-labelledby="fm-why"><h2 id="fm-why">Why bring them here?</h2><ul class="fm-reasons">${reasons.map(row).join('')}</ul></section>
 ${topic('training', 'How training works.', 'Training is how Kiln learns your character, so they look like themselves in every shot. You bring the pictures and Kiln does the rest.', training)}
