@@ -35,6 +35,22 @@
 .fm-steps strong { display: block; font-weight: 700; font-size: 22px; line-height: 1.3; letter-spacing: -.015em; }
 .fm-steps span { display: block; max-width: 46ch; margin-top: 4px; font-size: 18px; line-height: 1.45; color: var(--soft); }
 
+.fm-reasons { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 3.4vw, 56px) 8vw; margin: clamp(28px, 3vw, 48px) 0 0; padding: 0; list-style: none; }
+.fm-reasons strong { display: block; font: 800 clamp(26px, 2.5vw, 40px)/1.05 var(--display); letter-spacing: var(--tracking-headline); }
+.fm-reasons span { display: block; max-width: 38ch; margin-top: 10px; font-size: 18px; line-height: 1.45; color: var(--soft); }
+
+/* A heading that stays beside its rows. */
+.fm-topic { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8vw; align-items: start; }
+.fm-topic-words { position: sticky; top: calc(86px + 32px); }
+.fm-topic-words p { max-width: 34ch; margin-top: 20px; font-size: 20px; line-height: 1.4; }
+.fm-rows > li { padding: 16px 0 20px; }
+.fm-rows strong { display: block; font-weight: 700; font-size: 22px; line-height: 1.3; letter-spacing: -.015em; }
+.fm-rows span { display: block; max-width: 56ch; margin-top: 4px; font-size: 18px; line-height: 1.5; color: var(--soft); }
+.fm-section + #fair-play { --soft: #c3c7bf; --line: #474b48; padding-top: clamp(56px, 6vw, 96px); background: var(--black); color: #fff; }
+#fair-play .fm-note { font-size: 17px; }
+#fair-play .fm-note a { color: #fff; }
+#fair-play a:focus-visible { outline-color: #fff; }
+
 .fm-apply { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8vw; align-items: start; scroll-margin-top: -10px; }
 .fm-section + .fm-apply { padding-top: clamp(56px, 6vw, 96px); background: #f4f4f0; }
 .fm-apply + .fm-section { padding-top: clamp(56px, 6vw, 96px); }
@@ -92,6 +108,14 @@
   .fm-offer > li { grid-template-columns: 1fr; gap: 6px; padding: 16px 0; }
   .fm-offer span { font-size: 18px; }
   .fm-how, .fm-apply { grid-template-columns: 1fr; gap: 36px; }
+  .fm-topic { grid-template-columns: 1fr; gap: 28px; }
+  .fm-topic-words { position: static; }
+  .fm-topic-words p { font-size: 19px; }
+  .fm-reasons { grid-template-columns: 1fr; gap: 26px; }
+  .fm-reasons strong { font-size: 26px; }
+  .fm-reasons span { margin-top: 6px; font-size: 17px; }
+  .fm-rows strong { font-size: 20px; }
+  .fm-rows span { font-size: 17px; }
   .fm-how img { height: auto; min-height: 0; aspect-ratio: 4 / 5; }
   .fm-steps > li { padding-left: 36px; }
   .fm-steps strong { font-size: 20px; }
