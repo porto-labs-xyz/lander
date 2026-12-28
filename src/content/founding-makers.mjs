@@ -8,7 +8,7 @@ const offer = [
   ['You work with the founder.', 'Richard will collaborate with you on code, and on feature ideas made just for you.'],
   ['Parties and dinners in London.', 'You’re invited to private evenings at places like Kensington Roof Gardens and The Mandrake Hotel, where we’re members. It’s our time to get together, talk and celebrate what we’ve achieved.'],
   ['NVIDIA Inception events.', 'You’re invited to private networking events.'],
-  ['24/7 support on Telegram.', 'Message us at any time, day or night.'],
+  ['24/7 support on Telegram.', 'Message us at any time, day or night. We share the contact privately once you’re in.'],
   ['Something to post, if you want.', 'Kiln social media assets and accolades, should you ever want to talk about it.'],
   ['You go in first.', 'Kiln Shop isn’t open yet. Founding Makers bring their characters in before everyone else.'],
   ['Discounts, for good.', 'They don’t stop after 3 months.'],

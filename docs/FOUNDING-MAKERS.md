@@ -80,5 +80,5 @@ It posts to the site's existing Formspree endpoint as `kind: founding-maker`, wi
 - The shop agreements in use still give older shares: 70% in the seller agreement and 65% in the pack addendum. The page says 80%. [kiln-studio #1208](https://github.com/porto-labs-xyz/kiln-studio/pull/1208) has 80/20 versions waiting for Richard's approval. The Licence Terms are still marked as a draft for counsel.
 - When the 3 months start. The page says "3 months" and nothing more.
 - Studio does not apply the offer yet. It takes 20% from everyone, and an ordinary account pays a training fee before it can list (`freeListings.places` is 0), so a Founding Maker would be charged both today.
-- Whether NVIDIA Inception lets a member bring guests to its private events, and which Telegram account or group Founding Makers message.
+- Whether NVIDIA Inception lets a member bring guests to its private events, The Telegram contact is never published on the page (Richard, 28 December). It is shared privately with each Founding Maker.
 - Change the page when the 25 places are gone, when Kiln Shop opens and when payouts reach more countries.
