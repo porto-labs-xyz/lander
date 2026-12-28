@@ -52,6 +52,21 @@
 .fm-band figcaption { position: absolute; z-index: 1; left: var(--pad); right: var(--pad); bottom: clamp(20px, 3.4vw, 56px); color: #fff; font: 800 clamp(52px, 11vw, 190px)/.9 var(--display); letter-spacing: var(--tracking-headline); text-wrap: balance; }
 .fm-band + .fm-section { padding-top: clamp(56px, 6vw, 96px); }
 
+/* Packs and pricing: loud numbers, then the limit in display type. */
+.fm-packs-lead { max-width: 44ch; margin-top: 20px; font-size: clamp(20px, 1.7vw, 26px); line-height: 1.4; text-wrap: pretty; }
+.fm-pack-table { width: 100%; margin-top: clamp(28px, 3vw, 48px); border-collapse: collapse; text-align: left; }
+.fm-pack-table caption { padding-bottom: 12px; text-align: left; font-size: 18px; color: var(--soft); }
+.fm-pack-table :is(th, td) { padding: 14px 16px 16px 0; border-top: 1px solid var(--line); font-size: 18px; font-weight: 400; line-height: 1.3; vertical-align: baseline; }
+.fm-pack-table thead th { font-size: 15px; color: var(--soft); }
+.fm-pack-table tbody tr:last-child :is(th, td) { border-bottom: 1px solid var(--line); }
+.fm-pack-table b { font: 800 clamp(28px, 3.6vw, 56px)/1 var(--display); letter-spacing: var(--tracking-headline); }
+.fm-pack-table td:last-child { color: var(--soft); }
+.fm-packs .fm-rows { margin-top: clamp(28px, 3vw, 48px); }
+.fm-limit { margin-top: clamp(36px, 4vw, 64px); padding: clamp(24px, 3vw, 48px); border-radius: 3px; background: var(--black); color: #fff; }
+.fm-limit h3 { margin: 0; font: 800 clamp(36px, 5.4vw, 88px)/.96 var(--display); letter-spacing: var(--tracking-headline); text-wrap: balance; }
+.fm-limit p { max-width: 52ch; margin-top: 20px; font-size: clamp(19px, 1.5vw, 23px); line-height: 1.45; }
+.fm-limit p + p { margin-top: 12px; color: #c3c7bf; }
+
 /* A heading that stays beside its rows. */
 .fm-topic { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8vw; align-items: start; }
 .fm-topic-words { position: sticky; top: calc(86px + 32px); }
@@ -130,6 +145,15 @@
   .fm-hero .fm-action { width: 100%; gap: 16px; margin-top: 20px; padding-inline: 16px; font-size: clamp(18px, 5.6vw, 24px); white-space: nowrap; }
   .fm-section { padding-inline: 24px; }
   .fm-how, .fm-apply, .fm-invite { grid-template-columns: 1fr; gap: 36px; }
+  .fm-pack-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .fm-pack-table tr { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; padding: 14px 0 16px; border-top: 1px solid var(--line); }
+  .fm-pack-table :is(th, td) { padding: 0; border: 0 !important; }
+  .fm-pack-table tbody th { grid-column: 1 / -1; }
+  .fm-pack-table td:nth-child(2) { grid-column: 1 / -1; color: var(--soft); }
+  .fm-pack-table td:nth-child(3)::before { content: 'Founding Maker'; display: block; font-size: 14px; color: var(--soft); }
+  .fm-pack-table td:nth-child(4)::before { content: 'After 3 months'; display: block; font-size: 14px; }
+  .fm-pack-table td:nth-child(4) { font: 800 28px/1 var(--display); letter-spacing: var(--tracking-headline); }
+  .fm-pack-table td:nth-child(4)::before { font: 400 14px/1.3 var(--sans); letter-spacing: 0; }
   .fm-band figcaption { left: 24px; right: 24px; }
   .fm-about, .fm-founder { grid-template-columns: 1fr; gap: 28px; }
   .fm-company { margin-top: 18px; font-size: 18px; }
