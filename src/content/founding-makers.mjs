@@ -103,6 +103,7 @@ const founder = [
   ['Music production', 'He has arranged strings for Jordan Rakei and collaborated with him on the duo project Kwalia.'],
   ['Technology', 'A Rust and TypeScript engineer, he led the protocol team at Movement Labs and worked on decentralised systems at Parity Technologies, Fuel Labs and Dapper Labs.'],
   ['Creator economies', 'He has worked on creator economies and digital marketplaces, including as CTO of a crypto music start-up in London.'],
+  ['Founder development', 'His approach to building Kiln has been informed by <a href="https://altalab.ai/">Alta Labs Accelerator</a>, the founder programme by <a href="https://altair.vc/">AltaIR Capital</a>.'],
 ]
 
 const band = (file, word, alt) => `<figure class="fm-band"><img src="/assets/founding/${file}.webp" width="2000" height="900" alt="${alt}" loading="lazy" decoding="async"><figcaption aria-hidden="true">${word}</figcaption></figure>`
