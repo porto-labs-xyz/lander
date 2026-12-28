@@ -14,6 +14,23 @@
 | Kiln Shop isn't open yet | The shop is closed in production while it is stocked |
 | Payouts to UK bank accounts so far | `market.cashOutCountries` in kiln-studio's `shared/pricing.json`, which is `GB` only |
 
+## Training, licences and fairness
+
+Richard asked on 28 December for more on how training works, written for AI creators and not developers, plus the licence, the benefits, the ethics and how Kiln polices the shop, with links to the Terms of Service and Privacy Policy. His rule: mention Amazon Rekognition, and reveal no other technical detail. The page never names a model, a training provider, a file type, a threshold or a matching method. Keep it that way.
+
+| On the page | Source in kiln-studio |
+| --- | --- |
+| Your pictures train only your character; not used for Kiln's own AI | `makerFlowWords`; Terms of Service section 3; Privacy Policy |
+| About 20 minutes | `oneFlow.trainingMinutes` |
+| Personal, inside Kiln only, never a file, 5, 10, 20 or 50 pictures | The generation pack addendum, 22 December |
+| Off-limits uses; ending a licence | Licence Terms, sections 3 and 4 |
+| Rekognition checks for unsafe content and is not used to recognise people | Privacy Policy; `shop_store/ops/assets` |
+| Camera photos turned away; removed pictures can't return; a pause after repeat takedowns; report link | `docs/MARKET.md` |
+| Identity check before a first payout | `docs/MARKET.md`, Cash-out |
+| Automatic checks miss things; no person sees every character first | Seller agreement, section 5 |
+
+If the public figure check is switched on, change "We don't use it to recognise people" here and in the Privacy Policy first: that check uses Rekognition to look for well-known faces.
+
 The pictures are Mara, from Kiln's own @third.floor.left account: [her room](../static/assets/founding/mara-room.webp) and [the lip ring](../static/assets/founding/mara-ring.webp). Richard chose her on 28 December in place of the Courier from the launch reel, who was on the page when it first went live. The [sharing card](../static/images/kiln-share-founding-makers-mara.png) uses the first, under a new filename to sidestep cached previews.
 
 ## The form
@@ -22,6 +39,8 @@ It posts to the site's existing Formspree endpoint as `kind: founding-maker`, wi
 
 ## Not settled
 
+- The Terms of Service at studio.letskiln.xyz/terms are the 5 December version, which says nothing about training, selling or licences. The 21 December version covers them and is not live.
+- The shop agreements still give older shares: 70% in the seller agreement and 65% in the pack addendum. The page says 80%. The Licence Terms are still marked as a draft for counsel.
 - When the 3 months start. The page says "3 months" and nothing more.
 - Studio does not apply the offer yet. It takes 20% from everyone and `freeListings.places` is 0, so a Founding Maker would be charged both today.
 - Change the page when the 25 places are gone, when Kiln Shop opens and when payouts reach more countries.

@@ -10,19 +10,58 @@ const offer = [
 ]
 
 const steps = [
-  ['Bring your character.', 'An AI character you created, wherever you made it. One or two pictures are enough to start.'],
+  ['Bring your character.', 'An AI character you created, wherever you made it.'],
   ['Set your fee.', 'Other creators pay it to put your character in their films.'],
   ['Get paid every time someone uses them in their video.', 'Your character stays yours. Only people who buy it can use it.'],
 ]
+
+const reasons = [
+  ['Nothing new to make.', 'Bring a character you already have. Other creators make the films.'],
+  ['They stay yours.', 'You keep your rights, and you can still use your character anywhere else.'],
+  ['You’re in charge.', 'Change your fee or take them off sale whenever you like. People who already bought keep what they paid for.'],
+  ['You can use them too.', 'Put your trained character in your own films.'],
+]
+
+// Plain on purpose: what training does for a creator, never how it is built or which tools run it.
+const training = [
+  ['You show Kiln your character.', 'One or two pictures are enough. Kiln draws more from yours, so it knows them from every side.'],
+  ['Kiln learns them.', 'Their face, their hair, their look. It takes about 20 minutes, and we tell you when it’s done.'],
+  ['They keep their look.', 'Put them in a new place, a new pose or a new light, and they still look like your character.'],
+  ['Your pictures are only for them.', 'They train your character and nothing else. We don’t use them to train Kiln’s own AI.'],
+  ['Nobody can download it.', 'Your trained character is kept in private storage. Buyers never get a file. Delete your character and the trained version goes too.'],
+]
+
+const licence = [
+  ['No licence, no character.', 'Only an account with a Kiln licence can make new pictures with them.'],
+  ['It’s personal.', 'One licence, one account. It can’t be shared, sold on or used outside Kiln.'],
+  ['It runs out.', 'A licence covers 5, 10, 20 or 50 new pictures. To make more, they buy again and you get paid again.'],
+  ['Some things are off limits.', 'No sexual content, political campaigns or fake endorsements with your character. If someone breaks that, we can end their licence.'],
+]
+
+const fairness = [
+  ['Created characters only.', 'No real people, no public figures, and nobody else’s characters.'],
+  ['You give your word.', 'Each time you list, you confirm that you made the character and have the right to sell it. We keep a record.'],
+  ['Pictures are checked.', 'Amazon Rekognition, a service from AWS, checks pictures for unsafe content, such as explicit images, gore, self-harm and hate symbols. We don’t use it to recognise people. We also look for signs of a camera photo, and turn those away.'],
+  ['Anyone can report a character.', 'There’s a report link on every character’s page, and you don’t need an account to use it. A person looks at each report.'],
+  ['We take things down.', 'If a character turns out to be a real person or someone else’s work, it comes off sale and we delete the trained version. A picture we’ve taken down can’t be uploaded again. If it keeps happening, that account can’t train anyone new.'],
+  ['We check who gets paid.', 'Stripe checks a seller’s identity before their first payout.'],
+  ['No check is perfect.', 'Automatic checks miss things, and a person doesn’t see every character before it goes on sale. If something looks wrong, please report it.'],
+]
+
+const terms = '<a href="https://studio.letskiln.xyz/terms">Terms of Service</a>'
+const privacy = '<a href="https://studio.letskiln.xyz/privacy.html">Privacy Policy</a>'
 
 const questions = [
   ['I already commented or sent a DM.', 'Thank you. Please fill in the form too, so we have everyone in one place.'],
   ['When can I start selling?', 'Kiln Shop isn’t open yet. Founding Makers go in first, and we’ll email you when it’s ready for your character.'],
   ['What happens after 3 months?', 'You keep 80% of your fee and Kiln takes 20%, the same as every other Maker. The discounts, events and private gatherings carry on.'],
+  ['Can I bring fan art?', 'No. Bring a character you created yourself, not one from a show, a game or another artist, even if you drew the picture.'],
+  ['What if someone copies my character?', 'Use the report link on the character’s page. If it copies your work, we take it down.'],
   ['Can I apply from outside the UK?', 'Yes. Payouts only go to UK bank accounts so far, so tell us where you’re based and we’ll let you know where things stand.'],
 ]
 
 const row = ([name, line]) => `<li><strong>${name}</strong><span>${line}</span></li>`
+const topic = (id, title, lead, rows, after = '') => `<section class="fm-section fm-topic" id="${id}" aria-labelledby="fm-${id}"><div class="fm-topic-words"><h2 id="fm-${id}">${title}</h2><p>${lead}</p></div><div><ul class="fm-sheet fm-rows">${rows.map(row).join('')}</ul>${after}</div></section>`
 const name = (id, label, optional) => `<label for="fm-${id}">${label}${optional ? '<small>Optional</small>' : ''}</label>`
 const input = ([id, label, attributes, optional]) => `<div class="fm-field">${name(id, label, optional)}<input id="fm-${id}" name="${id}" ${attributes}></div>`
 
@@ -39,14 +78,18 @@ const main = `<main id="main" class="fm">
 <section class="fm-hero" aria-labelledby="fm-title"><img src="/assets/founding/mara-room.webp" width="1080" height="1080" alt="Mara, a character made in Kiln: a young woman with bleached hair and a lip ring, chin in her hands, in a messy bedroom." fetchpriority="high"><div class="fm-hero-words"><h1 id="fm-title">Become a Founding Maker.</h1><p>The first 25 creators on Kiln keep 100% for 3 months. No fees.</p><a class="fm-action" href="#apply">Apply <span class="square" aria-hidden="true"></span></a></div></section>
 <section class="fm-section" aria-labelledby="fm-offer"><h2 id="fm-offer">A special seat at the table.</h2><ul class="fm-sheet fm-offer">${offer.map(row).join('')}</ul></section>
 <section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><img src="/assets/founding/mara-ring.webp" width="720" height="1280" alt="The same character looking down as she fastens her lip ring." loading="lazy" decoding="async"></section>
+<section class="fm-section" aria-labelledby="fm-why"><h2 id="fm-why">Why bring them here?</h2><ul class="fm-reasons">${reasons.map(row).join('')}</ul></section>
+${topic('training', 'How training works.', 'Training is how Kiln learns your character, so they look like themselves in every shot. You bring the pictures and Kiln does the rest.', training)}
+${topic('licence', 'Who can use them.', 'When someone buys your character, they get a Kiln licence. Think of it as casting an actor: they can put them in their films, but they don’t own them.', licence)}
+${topic('fair-play', 'How we keep it fair.', 'People need to trust the characters in the shop, and the people behind them. These are the rules, and how we check them.', fairness, `<p class="fm-note">Read our ${terms} and ${privacy}. The Privacy Policy names the companies we work with.</p>`)}
 <section class="fm-section fm-apply" id="apply" aria-labelledby="fm-apply"><div class="fm-apply-words"><h2 id="fm-apply">Apply.</h2><p>Tell us who you are and show us your character.</p><ul class="fm-sheet fm-allowed"><li><strong>Yes</strong><span>AI characters you created</span></li><li><strong>No</strong><span>Camera photos, public figures, someone else’s character</span></li></ul></div>
-<div class="fm-form"><form class="fm-sheet" action="${signupEndpoint}" method="POST" data-enquiry-kind="founding-maker" data-idle-label="Apply">${inputs}<div class="fm-field">${name('about', 'About your character', true)}<textarea id="fm-about" name="about" rows="3" maxlength="2000" placeholder="Who are they? What’s their world?"></textarea></div><label class="fm-confirm"><input type="checkbox" name="confirmed" required><span>${foundingMakerConfirmation}</span></label><div class="form-trap" aria-hidden="true"><label>leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div><p class="form-error" role="alert" hidden></p><button class="fm-action" type="submit"><span data-submit-label>Apply</span><span class="square" aria-hidden="true"></span></button><p class="fm-note">Applying doesn’t hold a place. We’ll email you about it. We use your details only for this, and the form reaches us through Formspree. <a href="https://studio.letskiln.xyz/privacy.html">Privacy</a></p></form><div class="form-status" role="status" tabindex="-1" hidden><h3>Got it. Thank you.</h3><p>We’ll be in touch by email.</p></div></div></section>
+<div class="fm-form"><form class="fm-sheet" action="${signupEndpoint}" method="POST" data-enquiry-kind="founding-maker" data-idle-label="Apply">${inputs}<div class="fm-field">${name('about', 'About your character', true)}<textarea id="fm-about" name="about" rows="3" maxlength="2000" placeholder="Who are they? What’s their world?"></textarea></div><label class="fm-confirm"><input type="checkbox" name="confirmed" required><span>${foundingMakerConfirmation}</span></label><div class="form-trap" aria-hidden="true"><label>leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div><p class="form-error" role="alert" hidden></p><button class="fm-action" type="submit"><span data-submit-label>Apply</span><span class="square" aria-hidden="true"></span></button><p class="fm-note">Applying doesn’t hold a place. We’ll email you about it. We use your details only for this, and the form reaches us through Formspree. See our ${terms} and ${privacy}.</p></form><div class="form-status" role="status" tabindex="-1" hidden><h3>Got it. Thank you.</h3><p>We’ll be in touch by email.</p></div></div></section>
 <section class="fm-section" aria-labelledby="fm-questions"><h2 id="fm-questions">Questions.</h2><div class="fm-questions">${questions.map(([question, answer]) => `<details><summary>${question}</summary><p>${answer}</p></details>`).join('')}</div></section>
 </main>`
 
 export default {
   title: 'Become a Founding Maker | Kiln',
-  description: 'The first 25 creators on Kiln keep 100% for 3 months. No fees. Bring an AI character you created and apply for a place.',
+  description: 'The first 25 creators on Kiln keep 100% for 3 months. No fees. Bring an AI character you created, see how training works and apply for a place.',
   path: '/founding-makers/',
   // Header, menu, footer and contact dialog stay the home page's own.
   body: home.body.replace(/<main[\s\S]*<\/main>/, () => main),
