@@ -106,6 +106,9 @@
 .fm-founder + .fm-section { padding-top: clamp(56px, 6vw, 96px); }
 .fm-founder .fm-company { margin-top: 20px; }
 .fm-founder .fm-sheet { margin-top: 28px; }
+.fm-links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 20px; }
+.fm-links a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font: 800 22px/1 var(--display); letter-spacing: var(--tracking-headline); text-decoration: underline; text-underline-offset: 5px; }
+.fm-links .square { width: 9px; height: 9px; background: var(--ember); }
 
 /* The footer line is too pale to read at the site's own colour. */
 .fm ~ .site-footer.quiet, .fm ~ .site-footer.quiet .footer-bottom { color: var(--muted); }
