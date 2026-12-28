@@ -2,11 +2,16 @@
 
 `https://letskiln.xyz/founding-makers/`, from `src/content/founding-makers.mjs` and `src/styles/founding-makers.css`. Richard asked for it on 28 December 2026: people were answering the launch reel with "How to become a Founding Maker?" and "What are the benefits?", and needed one page that explains the offer and a form to fill in. It is separate from the public Help guide in Studio.
 
+## Tone
+
+Richard sends this link to close friends who make AI characters. On 28 December he asked for it not to read as cheap marketing, and for people to see at once that they can earn on an AI-native creator marketplace. So the opening, the page title and the link preview say what Kiln is and how a creator earns. The Founding Maker terms come after How it works, as plain sentences. No percentages, countdowns or "no fees" in the opening.
+
 ## Where each line comes from
 
 | On the page | Source |
 | --- | --- |
-| The first 25 keep 100% for 3 months, no fees; only ever 25 places; discounts, events and private gatherings, always; "a special seat at the table" | Richard's caption for the launch reel, 27 December 2026 |
+| The first 25; the whole fee for 3 months; listing is free; discounts, events and private gatherings, for good; "a seat at the table" | Richard's caption for the launch reel, 27 December 2026 |
+| Benefits: NVIDIA Inception private networking events; the founder collaborates on code and feature ideas; 24/7 support; no Kiln fee on sold items to begin with, then 80/20; listing in the shop, training characters and listing packs always free for a Founding Maker; Kiln social media assets and accolades, should they want to talk about it | Richard, 28 December 2026, after someone asked what the benefits are. He wrote "a limited time"; the page keeps the 3 months from the reel |
 | 80% after that, 20% to Kiln | Richard, 24 December 2026; `kilnCutBps` in kiln-studio |
 | "Get paid every time someone uses them in their video." | Richard's line for the Bring a character screen, 28 December 2026 |
 | One or two pictures, what is allowed and what is not, "stays yours" | `makerFlowWords.door` in kiln-studio |
@@ -31,7 +36,9 @@ Richard asked on 28 December for more on how training works, written for AI crea
 
 If the public figure check is switched on, change "We don't use it to recognise people" here and in the Privacy Policy first: that check uses Rekognition to look for well-known faces.
 
-The pictures are Mara, from Kiln's own @third.floor.left account: [her room](../static/assets/founding/mara-room.webp) and [the lip ring](../static/assets/founding/mara-ring.webp). Richard chose her on 28 December in place of the Courier from the launch reel, who was on the page when it first went live. The [sharing card](../static/images/kiln-share-founding-makers-mara.png) uses the first, under a new filename to sidestep cached previews.
+The opening is two cocktails at 2am: a red one with a lipstick kiss, spilling, and a half-drunk martini. Richard asked on 28 December for Mara to come out of it, because beside "your characters" she read as the Founding Maker herself and looked vulnerable. He asked for a photorealistic nightlife picture made with Recraft, then for one or two drinks only, then for messy, bratty, less try-hard and grittier. It was generated with Recraft V4.1 that day, with extra film grain added. [The desktop picture](../static/assets/founding/table.webp) and [the phone one](../static/assets/founding/table-phone.webp) are the same picture. The [sharing card](../static/images/kiln-share-founding-table.png) uses it too, under a new filename to sidestep cached previews.
+
+Mara, from Kiln's own @third.floor.left account, stays beside How it works as [an example of a character](../static/assets/founding/mara-ring.webp), and the caption says so.
 
 ## Protecting a character, and fan videos
 
@@ -59,5 +66,6 @@ It posts to the site's existing Formspree endpoint as `kind: founding-maker`, wi
 - The Terms of Service at studio.letskiln.xyz/terms are the 5 December version, which says nothing about training, selling or licences. The 21 December version covers them and is not live.
 - The shop agreements in use still give older shares: 70% in the seller agreement and 65% in the pack addendum. The page says 80%. [kiln-studio #1208](https://github.com/porto-labs-xyz/kiln-studio/pull/1208) has 80/20 versions waiting for Richard's approval. The Licence Terms are still marked as a draft for counsel.
 - When the 3 months start. The page says "3 months" and nothing more.
-- Studio does not apply the offer yet. It takes 20% from everyone and `freeListings.places` is 0, so a Founding Maker would be charged both today.
+- Studio does not apply the offer yet. It takes 20% from everyone, and an ordinary account pays a training fee before it can list (`freeListings.places` is 0), so a Founding Maker would be charged both today.
+- Whether NVIDIA Inception lets a member bring guests to its private events, and how 24/7 support is staffed and reached.
 - Change the page when the 25 places are gone, when Kiln Shop opens and when payouts reach more countries.

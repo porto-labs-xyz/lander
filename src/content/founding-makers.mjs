@@ -3,10 +3,14 @@ import { foundingMakerConfirmation, signupEndpoint } from '../lib/enquiry-form.m
 
 // The offer is Richard's: docs/FOUNDING-MAKERS.md has where each line comes from.
 const offer = [
-  ['100%', 'Your whole fee is yours for 3 months. After that you keep 80%, like every Maker.'],
-  ['No fees', 'Listing your character is free.'],
-  ['25 places', 'There will only ever be 25 Founding Makers.'],
-  ['Always', 'Discounts, events and private gatherings. These don’t stop after 3 months.'],
+  ['You keep everything you sell for, to begin with.', 'Kiln takes no fee for 3 months. After that you keep 80% and Kiln keeps 20%.'],
+  ['Listing is always free for you.', 'So is training your characters and listing your packs. That doesn’t change after 3 months.'],
+  ['You work with the founder.', 'Richard will collaborate with you on code, and on feature ideas made just for you.'],
+  ['NVIDIA Inception events.', 'You’re invited to private networking events.'],
+  ['24/7 support.', 'Ask for help at any time, day or night.'],
+  ['Something to post, if you want.', 'Kiln social media assets and accolades, should you ever want to talk about it.'],
+  ['You go in first.', 'Kiln Shop isn’t open yet. Founding Makers bring their characters in before everyone else.'],
+  ['You stay close.', 'Discounts and private gatherings carry on for good.'],
 ]
 
 const steps = [
@@ -72,7 +76,7 @@ const privacy = '<a href="https://studio.letskiln.xyz/privacy.html">Privacy Poli
 const questions = [
   ['I already commented or sent a DM.', 'Thank you. Please fill in the form too, so we have everyone in one place.'],
   ['When can I start selling?', 'Kiln Shop isn’t open yet. Founding Makers go in first, and we’ll email you when it’s ready for your character.'],
-  ['What happens after 3 months?', 'You keep 80% of your fee and Kiln takes 20%, the same as every other Maker. The discounts, events and private gatherings carry on.'],
+  ['What happens after 3 months?', 'You keep 80% of your fee and Kiln takes 20%, the same as every other Maker. Listing, training and packs stay free for you, and the discounts, events and private gatherings carry on.'],
   ['Can I bring fan art?', 'No. Bring a character you created yourself, not one from a show, a game or another artist, even if you drew the picture.'],
   ['What if someone copies my character?', 'Use the report link on the character’s page. If it copies your work, we take it down.'],
   ['Can I apply from outside the UK?', 'Yes. Payouts only go to UK bank accounts so far, so tell us where you’re based and we’ll let you know where things stand.'],
@@ -100,9 +104,9 @@ const inputs = [
 
 const main = `<main id="main" class="fm">
 <p class="fm-inception"><a class="inception-membership" href="https://www.nvidia.com/en-gb/startups/"><img src="/assets/kiln/nvidia-inception.png" width="1168" height="404" alt="" decoding="async"><span>Proud to be part of NVIDIA Inception.</span></a></p>
-<section class="fm-hero" aria-labelledby="fm-title"><img src="/assets/founding/mara-room.webp" width="1080" height="1080" alt="Mara, a character made in Kiln: a young woman with bleached hair and a lip ring, chin in her hands, in a messy bedroom." fetchpriority="high"><div class="fm-hero-words"><h1 id="fm-title">Become a Founding Maker.</h1><p>The first 25 creators on Kiln keep 100% for 3 months. No fees.</p><a class="fm-action" href="#apply">Apply <span class="square" aria-hidden="true"></span></a></div></section>
-<section class="fm-section" aria-labelledby="fm-offer"><h2 id="fm-offer">A special seat at the table.</h2><ul class="fm-sheet fm-offer">${offer.map(row).join('')}</ul></section>
-<section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><img src="/assets/founding/mara-ring.webp" width="720" height="1280" alt="The same character looking down as she fastens her lip ring." loading="lazy" decoding="async"></section>
+<section class="fm-hero" aria-labelledby="fm-title"><picture><source media="(max-width: 760px)" srcset="/assets/founding/table-phone.webp" width="900" height="1700"><img src="/assets/founding/table.webp" width="1024" height="1024" alt="A red cocktail with a lipstick kiss on the glass, spilling onto a scratched metal table beside a half-drunk martini." fetchpriority="high"></picture><div class="fm-hero-words"><h1 id="fm-title">Earn from your characters.</h1><p>Kiln is an AI-native creator marketplace. You set the fee, and other creators pay it to put your character in their films.</p><a class="fm-action" href="#apply">Become a Founding Maker <span class="square" aria-hidden="true"></span></a></div></section>
+<section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><figure class="fm-character"><img src="/assets/founding/mara-ring.webp" width="720" height="1280" alt="A young woman with bleached hair, looking down as she fastens her lip ring." loading="lazy" decoding="async"><figcaption>Mara, a character made in Kiln.</figcaption></figure></section>
+${topic('benefits', 'Your benefits.', 'What you get as a Founding Maker. It’s a seat at the table, for the first 25 creators on Kiln.', offer)}
 <section class="fm-section" aria-labelledby="fm-why"><h2 id="fm-why">Why bring them here?</h2><ul class="fm-reasons">${reasons.map(row).join('')}</ul></section>
 ${topic('training', 'How training works.', 'Training is how Kiln learns your character, so they look like themselves in every shot. You bring the pictures and Kiln does the rest.', training)}
 ${topic('licence', 'Who can use them.', 'When someone buys your character, they get a Kiln licence. Think of it as casting an actor: they can put them in their films, but they don’t own them.', licence)}
@@ -118,8 +122,8 @@ ${topic('fair-play', 'How we keep it fair.', 'People need to trust the character
 </main>`
 
 export default {
-  title: 'Become a Founding Maker | Kiln',
-  description: 'The first 25 creators on Kiln keep 100% for 3 months. No fees. Bring an AI character you created, see how training works and apply for a place.',
+  title: 'Earn from your characters | Kiln',
+  description: 'Kiln is an AI-native creator marketplace. You set the fee, and other creators pay it to put your character in their films.',
   path: '/founding-makers/',
   // Header, menu, footer and contact dialog stay the home page's own.
   body: home.body.replace(/<main[\s\S]*<\/main>/, () => main),

@@ -1,4 +1,4 @@
-/* /founding-makers/: Mara, a Kiln character, then the offer and the form as ruled sheets.
+/* /founding-makers/: two cocktails on a table, then the offer and the form as ruled sheets.
    Fields are rows in a sheet, never boxes, as in Studio's design rules. */
 .fm { --night: #0a0e0d; --black: #101112; --soft: #50544e; --line: #c9ccc5; --ember: #e2301d; color: var(--black); }
 .fm :is(h1, h2) { font-family: var(--display); font-weight: 800; letter-spacing: var(--tracking-headline); text-wrap: balance; }
@@ -12,10 +12,10 @@
 .fm-inception img { width: 140px; }
 .fm-inception span { max-width: none; }
 .fm-hero { position: relative; display: flex; align-items: flex-end; min-height: clamp(520px, calc(100svh - 150px), 860px); overflow: hidden; background: var(--night); color: #fff; }
-.fm-hero img { position: absolute; top: 0; right: 0; width: auto; max-width: none; height: 100%; aspect-ratio: 1; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent 2%, #000 40%); mask-image: linear-gradient(90deg, transparent 2%, #000 40%); }
+.fm-hero img { position: absolute; top: 0; right: clamp(-120px, calc((100vw - 1440px) / 2), 0px); width: auto; max-width: none; height: 100%; aspect-ratio: 1; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
 .fm-hero-words { position: relative; padding: 0 var(--pad) clamp(40px, 5vw, 80px); }
 .fm h1 { max-width: 7.6em; font-size: clamp(52px, 7.4vw, 124px); line-height: .94; }
-.fm-hero p { max-width: 26ch; margin-top: 24px; font-size: clamp(20px, 1.7vw, 26px); line-height: 1.35; }
+.fm-hero p { max-width: 33ch; text-wrap: pretty; margin-top: 24px; font-size: clamp(20px, 1.7vw, 26px); line-height: 1.35; }
 
 .fm-action { display: inline-flex; align-items: center; justify-content: space-between; gap: 40px; min-width: 220px; min-height: 60px; padding: 12px 20px 14px; border-radius: 3px; background: var(--black); color: #fff; font: 800 24px/1 var(--display); letter-spacing: var(--tracking-headline); transition: background-color .16s ease-out; }
 .fm-action .square { width: 10px; height: 10px; background: var(--ember); }
@@ -26,13 +26,11 @@
 
 .fm-sheet { margin: 0; padding: 0; list-style: none; border-bottom: 1px solid var(--line); }
 .fm-sheet > li { border-top: 1px solid var(--line); }
-.fm-offer { margin-top: clamp(28px, 3vw, 48px); }
-.fm-offer > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; gap: 5vw; padding: 16px 0 18px; }
-.fm-offer strong { font: 800 clamp(32px, 3.6vw, 56px)/1 var(--display); letter-spacing: var(--tracking-headline); }
-.fm-offer span { max-width: 38ch; font-size: 20px; line-height: 1.4; }
 
 .fm-how { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 8vw; }
 /* As tall as the steps beside it. */
+.fm-character { display: grid; grid-template-rows: minmax(0, 1fr) auto; margin: 0; }
+.fm-character figcaption { margin-top: 10px; font-size: 16px; line-height: 1.4; color: var(--soft); }
 .fm-how img { width: 100%; height: 0; min-height: 100%; object-fit: cover; object-position: 50% 40%; border-radius: 3px; }
 .fm-steps { margin-top: clamp(28px, 3vw, 48px); counter-reset: step; }
 .fm-steps > li { position: relative; padding: 16px 0 20px 48px; counter-increment: step; }
@@ -47,7 +45,7 @@
 /* A heading that stays beside its rows. */
 .fm-topic { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8vw; align-items: start; }
 .fm-topic-words { position: sticky; top: calc(86px + 32px); }
-.fm-topic-words p { max-width: 34ch; margin-top: 20px; font-size: 20px; line-height: 1.4; }
+.fm-topic-words p { text-wrap: pretty; max-width: 34ch; margin-top: 20px; font-size: 20px; line-height: 1.4; }
 .fm-rows > li { padding: 16px 0 20px; }
 .fm-rows strong { display: block; font-weight: 700; font-size: 22px; line-height: 1.3; letter-spacing: -.015em; }
 .fm-rows span { display: block; max-width: 56ch; margin-top: 4px; font-size: 18px; line-height: 1.5; color: var(--soft); }
@@ -106,7 +104,7 @@
 /* The footer line is too pale to read at the site's own colour. */
 .fm ~ .site-footer.quiet, .fm ~ .site-footer.quiet .footer-bottom { color: var(--muted); }
 
-/* Where the headline reaches her, the picture darkens under the words. */
+/* Where the headline reaches the table, the picture darkens under the words. */
 @media (max-width: 1100px) {
   .fm-hero::after { content: ''; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgb(10 14 13 / .8) 40%, var(--night) 80%); }
   .fm-hero-words { z-index: 1; }
@@ -114,14 +112,14 @@
 @media (max-width: 760px) {
   .fm-inception { padding: 0 24px; }
   .fm-hero { min-height: min(calc(100svh - 134px), 760px); }
-  .fm-hero img { inset: -9% 0 auto; width: 100%; height: 109%; aspect-ratio: auto; object-position: 44% 0; -webkit-mask-image: none; mask-image: none; }
-  .fm-hero-words { width: 100%; padding: 0 24px 28px; }
-  .fm h1 { font-size: clamp(46px, 14.4vw, 76px); }
+  .fm-hero img { inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-position: 50% 0; -webkit-mask-image: none; mask-image: none; }
+  /* The dark follows the words, however short the screen. */
+  .fm-hero::after { display: none; }
+  .fm-hero-words { width: 100%; padding: 88px 24px 28px; background: linear-gradient(transparent, rgb(10 14 13 / .84) 88px, var(--night) 62%); }
+  .fm h1 { max-width: none; font-size: clamp(38px, 12.2vw, 76px); }
   .fm-hero p { margin-top: 14px; }
-  .fm-hero .fm-action { width: 100%; margin-top: 20px; }
+  .fm-hero .fm-action { width: 100%; gap: 16px; margin-top: 20px; padding-inline: 16px; font-size: clamp(18px, 5.6vw, 24px); white-space: nowrap; }
   .fm-section { padding-inline: 24px; }
-  .fm-offer > li { grid-template-columns: 1fr; gap: 6px; padding: 16px 0; }
-  .fm-offer span { font-size: 18px; }
   .fm-how, .fm-apply { grid-template-columns: 1fr; gap: 36px; }
   .fm-about, .fm-founder { grid-template-columns: 1fr; gap: 28px; }
   .fm-company { margin-top: 18px; font-size: 18px; }
