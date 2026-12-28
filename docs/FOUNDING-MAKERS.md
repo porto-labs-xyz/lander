@@ -67,7 +67,7 @@ Added on 28 December at Richard's request, at the very top of the page. It is th
 
 ## About Porto Labs and the founder
 
-On 28 December Richard moved both sections up the page, in place of the Imagine picture and heading. They sit after Why bring them here? and before How training works.
+On 28 December Richard moved both sections up the page, in place of the Imagine picture and heading. They sit after Why bring them here? and before How training works. The LinkedIn link is the one on richardmelkonian.com. Richard also asked for Instagram and for icons; the Instagram address and the official icon files are still to come.
 
 Added on 28 December at Richard's request. The founding date, the founder and the company type are his words. The mission is the home page's own sentence. The portrait is [his headshot](../static/assets/founding/richard-melkonian.webp), supplied that day, resized and converted to sRGB with no other change. The bio lines come from his own account and are public: Slamdance 2025 and the Grand Jury nomination, his roles at Movement Labs, Parity Technologies, Fuel Labs and Dapper Labs, and CTO of a crypto music start-up. Older notes in CONTENT-SOURCES.md credit a co-founder; this page follows the 28 December instruction.
 
