@@ -10,7 +10,7 @@ const offer = [
   ['NVIDIA Inception events.', 'You’re invited to private networking events.'],
   ['24/7 support on Telegram.', 'Message us at any time, day or night. We share the contact privately once you’re in.'],
   ['Something to post, if you want.', 'Kiln social media assets and accolades, should you ever want to talk about it.'],
-  ['You go in first.', 'Kiln Shop isn’t open yet. Founding Makers bring their characters in before everyone else.'],
+  ['You go in first.', 'Founding Makers bring their characters into the shop before everyone else.'],
   ['Discounts, for good.', 'They don’t stop after 3 months.'],
 ]
 
@@ -76,7 +76,7 @@ const privacy = '<a href="https://studio.letskiln.xyz/privacy.html">Privacy Poli
 
 const questions = [
   ['I already commented or sent a DM.', 'Thank you. Please fill in the form too, so we have everyone in one place.'],
-  ['When can I start selling?', 'Kiln Shop isn’t open yet. Founding Makers go in first, and we’ll email you when it’s ready for your character.'],
+  ['When can I start selling?', 'After we do an onboarding call together. The shop and its training are live.'],
   ['What happens after 3 months?', 'You keep 80% of your fee and Kiln takes 20%, the same as every other Maker. Listing, training and packs stay free for you, and the discounts, events and private gatherings carry on.'],
   ['Can I bring fan art?', 'No. Bring a character you created yourself, not one from a show, a game or another artist, even if you drew the picture.'],
   ['What if someone copies my character?', 'Use the report link on the character’s page. If it copies your work, we take it down.'],
@@ -105,8 +105,7 @@ const inputs = [
 ].map(input).join('')
 
 const main = `<main id="main" class="fm">
-<p class="fm-inception"><a class="inception-membership" href="https://www.nvidia.com/en-gb/startups/"><img src="/assets/kiln/nvidia-inception.png" width="1168" height="404" alt="" decoding="async"><span>Proud to be part of NVIDIA Inception.</span></a></p>
-<section class="fm-hero" aria-labelledby="fm-title"><picture><source media="(max-width: 760px)" srcset="/assets/founding/kiln-phone.webp" width="900" height="1700"><img src="/assets/founding/kiln.webp" width="1400" height="1400" alt="Looking down into a pottery kiln at full heat, with a bowl glowing red inside." fetchpriority="high"></picture><div class="fm-hero-words"><h1 id="fm-title">Earn from your characters.</h1><p>Kiln is an AI-native creator marketplace. You set the fee, and other creators pay it to put your character in their films.</p><a class="fm-action" href="#apply">Become a Founding Maker <span class="square" aria-hidden="true"></span></a></div></section>
+<section class="fm-hero" aria-labelledby="fm-title"><picture><source media="(max-width: 760px)" srcset="/assets/founding/kiln-phone.webp" width="900" height="1700"><img src="/assets/founding/kiln.webp" width="1400" height="1400" alt="Looking down into a pottery kiln at full heat, with a bowl glowing red inside." fetchpriority="high"></picture><div class="fm-hero-words"><p class="fm-inception"><a class="inception-membership" href="https://www.nvidia.com/en-gb/startups/"><img src="/assets/kiln/nvidia-inception.png" width="1168" height="404" alt="" decoding="async"><span>Proud to be part of NVIDIA Inception.</span></a></p><h1 id="fm-title">Earn from your characters.</h1><p>Kiln is an AI-native creator marketplace. You set the fee, and other creators pay it to put your character in their films.</p><a class="fm-action" href="#apply">Become a Founding Maker <span class="square" aria-hidden="true"></span></a></div></section>
 <section class="fm-section fm-invite" aria-labelledby="fm-invite"><h2 id="fm-invite">Create. Imagine. Build. Found it with me.</h2><div><p>Kiln is new, and its first 25 Makers will shape it. Bring the characters you’ve imagined. We’ll build the place where AI creators get paid, and we’ll do it together.</p><p class="fm-signed">Richard Melkonian, founder</p></div></section>
 ${band('camera', 'Create.', 'A cinema camera in a dark film studio, lit by a red tube light.')}
 <section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><img src="/assets/founding/disco.webp" width="1218" height="1120" alt="A mirror ball throwing red and gold light across a dark club." loading="lazy" decoding="async"></section>

@@ -6,13 +6,14 @@
 .fm-section { padding: clamp(56px, 6vw, 96px) var(--pad); }
 .fm-section + .fm-section { padding-top: 0; }
 
-/* The badge keeps its own white ground, so it sits in a white strip above the picture. */
-.fm-inception { display: flex; align-items: center; height: 64px; padding: 0 var(--pad); background: #fff; }
-.fm-inception .inception-membership { min-height: 44px; margin: 0; }
-.fm-inception img { width: 140px; }
-.fm-inception span { max-width: none; }
-.fm-hero { position: relative; display: flex; align-items: flex-end; min-height: clamp(520px, calc(100svh - 150px), 860px); overflow: hidden; background: var(--night); color: #fff; }
-.fm-hero img { position: absolute; top: 0; right: clamp(-120px, calc((100vw - 1440px) / 2), 0px); width: auto; max-width: none; height: 100%; aspect-ratio: 1; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
+/* The badge keeps its own white ground: a white card right above the headline. */
+.fm-inception { margin: 0 0 clamp(20px, 2.4vw, 36px); }
+.fm-hero .fm-inception { max-width: none; font-size: inherit; }
+.fm-inception .inception-membership { gap: clamp(12px, 1.4vw, 20px); margin: 0; padding: clamp(10px, 1vw, 16px) clamp(14px, 1.6vw, 24px) clamp(10px, 1vw, 16px) clamp(10px, 1vw, 16px); border-radius: 3px; background: #fff; color: var(--black); font-size: clamp(15px, 1.25vw, 19px); line-height: 1.25; }
+.fm-inception img { width: clamp(170px, 21vw, 320px); }
+.fm-inception span { max-width: 13ch; font-weight: 700; }
+.fm-hero { position: relative; display: flex; align-items: flex-end; min-height: clamp(520px, calc(100svh - 86px), 860px); overflow: hidden; background: var(--night); color: #fff; }
+.fm-hero picture img { position: absolute; top: 0; right: clamp(-120px, calc((100vw - 1440px) / 2), 0px); width: auto; max-width: none; height: 100%; aspect-ratio: 1; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
 .fm-hero-words { position: relative; padding: 0 var(--pad) clamp(40px, 5vw, 80px); }
 .fm h1 { max-width: 7.6em; font-size: clamp(52px, 7.4vw, 124px); line-height: .94; }
 .fm-hero p { max-width: 33ch; text-wrap: pretty; margin-top: 24px; font-size: clamp(20px, 1.7vw, 26px); line-height: 1.35; }
@@ -119,9 +120,8 @@
   .fm-hero-words { z-index: 1; }
 }
 @media (max-width: 760px) {
-  .fm-inception { padding: 0 24px; }
-  .fm-hero { min-height: min(calc(100svh - 134px), 760px); }
-  .fm-hero img { inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-position: 50% 0; -webkit-mask-image: none; mask-image: none; }
+  .fm-hero { min-height: min(calc(100svh - 70px), 760px); }
+  .fm-hero picture img { inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-position: 50% 0; -webkit-mask-image: none; mask-image: none; }
   /* The dark follows the words, however short the screen. */
   .fm-hero::after { display: none; }
   .fm-hero-words { width: 100%; padding: 88px 24px 28px; background: linear-gradient(transparent, rgb(10 14 13 / .84) 88px, var(--night) 62%); }
