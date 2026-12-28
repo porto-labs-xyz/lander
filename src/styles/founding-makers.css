@@ -79,6 +79,7 @@
 
 .fm-apply { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8vw; align-items: start; scroll-margin-top: -10px; }
 .fm-apply { background: #f4f4f0; }
+.fm-section + .fm-apply { padding-top: clamp(56px, 6vw, 96px); }
 .fm-apply + .fm-section { padding-top: clamp(56px, 6vw, 96px); }
 .fm-apply-words > p { max-width: 30ch; margin-top: 20px; font-size: 20px; line-height: 1.4; }
 .fm-allowed { margin-top: 32px; }

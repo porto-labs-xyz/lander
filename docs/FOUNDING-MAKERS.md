@@ -84,6 +84,8 @@ Added on 28 December at Richard's request. The founding date, the founder and th
 
 ## The form
 
+On 28 December Richard moved the form up to sit right after Why bring them here?, ahead of About Porto Labs. The rest of the page keeps its order.
+
 It posts to the site's existing Formspree endpoint as `kind: founding-maker`, with the subject "Founding Maker: name (handle)", through `src/lib/enquiry-form.mjs`. It never opts anyone in to marketing. No real application was sent while building it, so delivery to an inbox is unverified.
 
 ## Not settled
