@@ -1,9 +1,29 @@
 export const signupEndpoint = 'https://formspree.io/f/xjgepgbg'
 export const consentText = 'Email me Kiln product and launch updates. I can unsubscribe at any time.'
+export const foundingMakerConfirmation = 'I’m 18 or over, and I created this character. It isn’t a camera photo, a public figure or someone else’s character.'
+
+// Keys read as labels in the email that reaches Richard.
+function foundingMakerPayload(fields) {
+  const text = name => String(fields[name] || '').trim()
+  if (fields.confirmed !== 'on') throw new Error('Please confirm that you created this character.')
+  return {
+    email: text('email'),
+    kind: 'founding-maker',
+    name: text('name'),
+    instagram_or_tiktok: text('handle'),
+    country: text('country'),
+    character_link: text('link'),
+    about_character: text('about'),
+    confirmed: foundingMakerConfirmation,
+    company_updates: 'no',
+    _subject: `Founding Maker: ${text('name')} (${text('handle')})`,
+  }
+}
 
 export function enquiryPayload(kind, fields) {
-  if (!['interest', 'contact'].includes(kind)) throw new Error('Please choose a valid enquiry type.')
+  if (!['interest', 'contact', 'founding-maker'].includes(kind)) throw new Error('Please choose a valid enquiry type.')
   if (fields.website) throw new Error('We could not accept this submission.')
+  if (kind === 'founding-maker') return foundingMakerPayload(fields)
   if (kind === 'interest' && fields.consent !== 'on') throw new Error('Please confirm you would like product and launch updates.')
   return {
     email: String(fields.email || '').trim(),
@@ -17,12 +37,12 @@ export function enquiryPayload(kind, fields) {
   }
 }
 
-export function bindEnquiryForm(form, { fetchImpl = globalThis.fetch, timeoutMs = 15000, idleLabel = "Send message", readFields = () => Object.fromEntries(new FormData(form)) } = {}) {
+export function bindEnquiryForm(form, { fetchImpl = globalThis.fetch, timeoutMs = 15000, idleLabel = form.dataset.idleLabel || "Send message", readFields = () => Object.fromEntries(new FormData(form)) } = {}) {
   let pending = false, disposed = false, controller, timer
   const button = form.querySelector('[type=submit]')
   const label = button.querySelector?.('[data-submit-label]')
   const error = form.querySelector('.form-error')
-  const status = form.closest('dialog').querySelector('.form-status')
+  const status = (form.closest('dialog') || form.parentElement).querySelector('.form-status')
   const controls = [...form.querySelectorAll('input,select,textarea,button')]
   async function submit(event) {
     event.preventDefault()
@@ -46,7 +66,8 @@ export function bindEnquiryForm(form, { fetchImpl = globalThis.fetch, timeoutMs 
       if (!response.ok || !result || result.errors?.length) throw new Error('We couldn’t confirm your submission. Please try again or email richard@portolabs.xyz.')
       if (disposed) return
       form.reset(); form.hidden = true; status.hidden = false
-      status.querySelector('.dialog-done').focus()
+      const target = status.querySelector('.dialog-done') || status
+      target.focus()
     } catch (failure) {
       if (disposed) return
       error.textContent = failure.name === 'AbortError' ? 'The connection took too long. Your details are still here. Please try again.' : 'We couldn’t confirm your submission. Your details are still here. Please retry or email richard@portolabs.xyz.'
