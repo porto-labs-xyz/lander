@@ -14,19 +14,6 @@ const offer = [
   ['Discounts, for good.', 'They don’t stop after 3 months.'],
 ]
 
-// Sizes and discounts are kiln-studio's generationPacks; the example fee is $2 a picture.
-const packs = [
-  ['5', 'No discount', '$10.00', '$8.00'],
-  ['10', '5% off', '$19.00', '$15.20'],
-  ['20', '10% off', '$36.00', '$28.80'],
-  ['50', '20% off', '$80.00', '$64.00'],
-]
-const packRules = [
-  ['You set the fee.', 'Choose a fee for each new picture, from $1 to $500. You can change it for future packs whenever you like.'],
-  ['Buyers pay once, up front.', 'They pay your fee for every picture in the pack, plus a small Kiln charge for making each picture.'],
-  ['You’re paid when the pack is bought.', 'Not as it’s used. An unused pack can be returned within 7 days.'],
-]
-
 const steps = [
   ['Bring your character.', 'An AI character you created, wherever you made it.'],
   ['Set your fee.', 'Other creators pay it to put your character in their films.'],
@@ -122,10 +109,9 @@ const main = `<main id="main" class="fm">
 <section class="fm-section fm-invite" aria-labelledby="fm-invite"><h2 id="fm-invite">Create. Imagine. Build. Found it with me.</h2><div><p>Kiln is new, and its first 25 Makers will shape it. Bring the characters you’ve imagined. We’ll build the place where AI creators get paid, and we’ll do it together.</p><p class="fm-signed">Richard Melkonian, founder</p></div></section>
 ${band('camera', 'Create.', 'A cinema camera in a dark film studio, lit by a red tube light.')}
 <section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><img src="/assets/founding/disco.webp" width="1218" height="1120" alt="A mirror ball throwing red and gold light across a dark club." loading="lazy" decoding="async"></section>
-<section class="fm-section fm-packs" id="packs" aria-labelledby="fm-packs"><h2 id="fm-packs">Packs and pricing.</h2><p class="fm-packs-lead">Your character is sold in packs. One pack is a fixed number of new pictures with your character, for one account.</p>
-<table class="fm-pack-table"><caption>Example: you set a fee of $2 a picture.</caption><thead><tr><th scope="col">Pack</th><th scope="col">Buyer’s discount</th><th scope="col">You earn as a Founding Maker</th><th scope="col">You earn after 3 months</th></tr></thead><tbody>${packs.map(([size, off, all, share]) => `<tr><th scope="row"><b>${size}</b> pictures</th><td>${off}</td><td><b>${all}</b></td><td>${share}</td></tr>`).join('')}</tbody></table>
-<ul class="fm-sheet fm-rows">${packRules.map(row).join('')}</ul>
-<div class="fm-limit"><h3>When a pack is used up, that’s it.</h3><p>A pack of 10 makes 10 new pictures with your character. After the 10th, Kiln stops. That account can’t make one more picture with your character until it buys another pack, and you’re paid again.</p><p>Kiln counts every picture itself, on its own technology. A buyer can’t reset the count, skip it or get around it. The limit is guaranteed.</p><p>And it’s built to be verified. Kiln is opening a public GraphQL API, so anyone can look up every licence and how much of it has been used.</p></div></section>
+<section class="fm-section fm-packs" id="packs" aria-labelledby="fm-packs"><h2 id="fm-packs">Packs and pricing.</h2><p class="fm-packs-lead">Fans buy character packs. You set your fee and get paid when a pack is bought.</p>
+<div class="fm-limit"><h3>$64 earned.</h3><p>Example: a pack of 50 new pictures with your character, with a $64 creator fee. As a Founding Maker, you keep the full $64 during your fee-free period.</p><p>Once all 50 pictures have been used, generation stops until another pack is bought.</p></div>
+<p class="fm-note">Buyers also pay Kiln’s generation charge. We’re opening a public GraphQL API so licence usage can be checked.</p></section>
 ${topic('benefits', 'Your benefits.', 'What you get as a Founding Maker. It’s a seat at the table, for the first 25 creators on Kiln.', offer)}
 <section class="fm-section" aria-labelledby="fm-why"><h2 id="fm-why">Why bring them here?</h2><ul class="fm-reasons">${reasons.map(row).join('')}</ul></section>
 <section class="fm-section fm-about" id="about" aria-labelledby="fm-about-title"><h2 id="fm-about-title">About Porto Labs.</h2><div><p class="fm-mission">We put powerful creative tools in creators’ hands so they can create what they imagine, keep control of their work, and earn when others draw on it.</p><p class="fm-company">Porto Labs Ltd makes Kiln. Founded on 11 September 2026 by Richard Melkonian, it is registered in England and Wales under company number <a href="https://find-and-update.company-information.service.gov.uk/company/17452681">17452681</a>.</p><p class="fm-company"><strong>Company banking</strong><br>Revolut Business<br>30 South Colonnade, London E14 5HX, United Kingdom.</p></div></section>
