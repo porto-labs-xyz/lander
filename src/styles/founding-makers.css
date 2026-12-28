@@ -54,7 +54,7 @@
 .fm-band + .fm-section { padding-top: clamp(56px, 6vw, 96px); }
 
 /* Packs and pricing: loud numbers, then the limit in display type. */
-.fm-packs h2 small { display: block; margin-top: 12px; font: 400 clamp(18px, 1.4vw, 22px)/1.3 var(--sans); letter-spacing: 0; color: var(--soft); }
+.fm-invite h2 small, .fm-packs h2 small { display: block; margin-top: 12px; font: 400 clamp(18px, 1.4vw, 22px)/1.3 var(--sans); letter-spacing: 0; color: var(--soft); }
 .fm-packs-lead { max-width: 44ch; margin-top: 20px; font-size: clamp(20px, 1.7vw, 26px); line-height: 1.4; text-wrap: pretty; }
 .fm-pack-table { width: 100%; margin-top: clamp(28px, 3vw, 48px); border-collapse: collapse; text-align: left; }
 .fm-pack-table caption { padding-bottom: 12px; text-align: left; font-size: 18px; color: var(--soft); }
