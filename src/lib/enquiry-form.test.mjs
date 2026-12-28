@@ -53,3 +53,18 @@ test('registration restores its own submit label after a provider failure', asyn
  assert.equal(f.button.disabled,false)
  dispose()
 })
+test('a Founding Maker application carries its details, never opts into marketing and needs the confirmation', () => {
+ const fields={email:' maker@example.com ',name:' Ada ',handle:'@ada',country:'Japan',link:'',about:'A courier.',confirmed:'on'}
+ const payload=enquiryPayload('founding-maker',fields)
+ assert.deepEqual([payload.email,payload.name,payload.instagram_or_tiktok,payload.country,payload.about_character],['maker@example.com','Ada','@ada','Japan','A courier.'])
+ assert.equal(payload.company_updates,'no');assert.equal(payload._subject,'Founding Maker: Ada (@ada)')
+ assert.throws(()=>enquiryPayload('founding-maker',{...fields,confirmed:undefined}),/created this character/)
+ assert.throws(()=>enquiryPayload('founding-maker',{...fields,website:'spam'}),/accept/)
+})
+test('a form on a page, outside a dialog, shows and focuses its own status', async () => {
+ const f=fixture('founding-maker',true);let focused=false
+ f.form.dataset.idleLabel='Apply';f.form.closest=()=>null
+ const status={hidden:true,querySelector:()=>null,focus(){focused=true}};f.form.parentElement={querySelector:()=>status}
+ const dispose=bindEnquiryForm(f.form,{readFields:()=>({email:'maker@example.com',confirmed:'on'}),fetchImpl:async()=>({ok:true,json:async()=>({ok:true})})})
+ f.submit();await tick();assert.equal(status.hidden,false);assert.equal(focused,true);assert.equal(f.label.textContent,'Apply');dispose()
+})
