@@ -39,10 +39,14 @@ const licence = [
 ]
 
 const protection = [
-  ['There’s no file to pirate.', 'Buyers use your character inside Kiln. They never receive the trained version, so there’s nothing to leak or pass around.'],
+  ['There’s no file to pirate.', 'A fan buys a licence, sold in packs. They never receive the trained version, and the training file can’t be sent, swapped or sold on.'],
   ['Copying is against the rules.', 'The licence bans copying your character, reselling it or training another AI on it. If someone breaks the rules, we can suspend their account.'],
   ['Copies come down.', 'If someone lists a copy of your character on Kiln, report it. We take it down, and the same pictures can’t be uploaded again.'],
-  ['We’re honest about the rest.', 'Nobody can stop every copy on the internet. So we also make the official videos easy to find, and easy to tell apart.'],
+]
+
+const screenshots = [
+  ['They don’t have the training.', 'A screenshot is one flat picture. Keeping a character the same in shot after shot takes training, and that’s expensive to run.'],
+  ['They have nowhere official to post.', 'A stolen character can only go out on an unverified channel. The only fan videos on Kiln’s accounts, or on yours, are made with a pack.'],
 ]
 
 const fans = [
@@ -95,6 +99,7 @@ const inputs = [
 ].map(input).join('')
 
 const main = `<main id="main" class="fm">
+<p class="fm-inception"><a class="inception-membership" href="https://www.nvidia.com/en-gb/startups/"><img src="/assets/kiln/nvidia-inception.png" width="1168" height="404" alt="" decoding="async"><span>Proud to be part of NVIDIA Inception.</span></a></p>
 <section class="fm-hero" aria-labelledby="fm-title"><img src="/assets/founding/mara-room.webp" width="1080" height="1080" alt="Mara, a character made in Kiln: a young woman with bleached hair and a lip ring, chin in her hands, in a messy bedroom." fetchpriority="high"><div class="fm-hero-words"><h1 id="fm-title">Become a Founding Maker.</h1><p>The first 25 creators on Kiln keep 100% for 3 months. No fees.</p><a class="fm-action" href="#apply">Apply <span class="square" aria-hidden="true"></span></a></div></section>
 <section class="fm-section" aria-labelledby="fm-offer"><h2 id="fm-offer">A special seat at the table.</h2><ul class="fm-sheet fm-offer">${offer.map(row).join('')}</ul></section>
 <section class="fm-section fm-how" aria-labelledby="fm-how"><div><h2 id="fm-how">How it works.</h2><ol class="fm-sheet fm-steps">${steps.map(row).join('')}</ol></div><img src="/assets/founding/mara-ring.webp" width="720" height="1280" alt="The same character looking down as she fastens her lip ring." loading="lazy" decoding="async"></section>
@@ -102,6 +107,7 @@ const main = `<main id="main" class="fm">
 ${topic('training', 'How training works.', 'Training is how Kiln learns your character, so they look like themselves in every shot. You bring the pictures and Kiln does the rest.', training)}
 ${topic('licence', 'Who can use them.', 'When someone buys your character, they get a Kiln licence. Think of it as casting an actor: they can put them in their films, but they don’t own them.', licence)}
 ${topic('protection', 'Protecting your character.', 'Your character is your IP. This is how we guard it against copying and piracy.', protection)}
+${topic('screenshots', 'What about screenshots?', 'Anyone can take a screenshot of anything, and that includes your character. We can’t stop that, but there are two good reasons not to bother.', screenshots)}
 <section class="fm-section" id="fans" aria-labelledby="fm-fans"><h2 id="fm-fans">Your fans, your channel.</h2><ul class="fm-reasons">${fans.map(row).join('')}</ul></section>
 ${topic('fair-play', 'How we keep it fair.', 'People need to trust the characters in the shop, and the people behind them. These are the rules, and how we check them.', fairness, `<p class="fm-note">Read our ${terms} and ${privacy}. The Privacy Policy names the companies we work with.</p>`)}
 <section class="fm-section fm-apply" id="apply" aria-labelledby="fm-apply"><div class="fm-apply-words"><h2 id="fm-apply">Apply.</h2><p>Tell us who you are and show us your character.</p><ul class="fm-sheet fm-allowed"><li><strong>Yes</strong><span>AI characters you created</span></li><li><strong>No</strong><span>Camera photos, public figures, someone else’s character</span></li></ul></div>

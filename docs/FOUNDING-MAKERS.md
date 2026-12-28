@@ -39,7 +39,12 @@ Added on 28 December from Richard's note: protecting character IP and piracy, ve
 
 - Copying, reselling and training another AI are banned by the Licence Terms, section 3. Suspension is section 7 of the Terms of Service.
 - "With the fan's OK" is there because section 13 of the Terms of Service says Kiln won't use a person's outputs in marketing without separate permission. Neither the terms nor the licence has that permission yet. Kiln needs it before posting a fan's video on its own accounts.
+- Screenshots, added the same day from Richard's second note: the trained version is tied to the licence sold to a fan in packs and the training file can't be exchanged; a screenshot has no training behind it, and training is expensive to run; a stolen character can only go out on an unverified channel. "Only a pack buyer's video can appear on Kiln's accounts or the Maker's" is written as fan videos, because Makers and Kiln post their own videos too. It is a rule about what we share, and nothing in Studio enforces it.
 - A verified channel collab is a way of posting, from the Maker's channel and Kiln's together. Nothing in Studio marks a video as verified.
+
+## NVIDIA Inception
+
+Added on 28 December at Richard's request, at the very top of the page. It is the home page's approved badge, words and link. CONTENT-SOURCES.md has its source.
 
 ## About Porto Labs and the founder
 
@@ -52,7 +57,7 @@ It posts to the site's existing Formspree endpoint as `kind: founding-maker`, wi
 ## Not settled
 
 - The Terms of Service at studio.letskiln.xyz/terms are the 5 December version, which says nothing about training, selling or licences. The 21 December version covers them and is not live.
-- The shop agreements still give older shares: 70% in the seller agreement and 65% in the pack addendum. The page says 80%. The Licence Terms are still marked as a draft for counsel.
+- The shop agreements in use still give older shares: 70% in the seller agreement and 65% in the pack addendum. The page says 80%. [kiln-studio #1208](https://github.com/porto-labs-xyz/kiln-studio/pull/1208) has 80/20 versions waiting for Richard's approval. The Licence Terms are still marked as a draft for counsel.
 - When the 3 months start. The page says "3 months" and nothing more.
 - Studio does not apply the offer yet. It takes 20% from everyone and `freeListings.places` is 0, so a Founding Maker would be charged both today.
 - Change the page when the 25 places are gone, when Kiln Shop opens and when payouts reach more countries.
