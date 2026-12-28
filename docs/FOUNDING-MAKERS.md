@@ -16,7 +16,7 @@ Richard sends this link to close friends who make AI characters. On 28 December 
 | "Get paid every time someone uses them in their video." | Richard's line for the Bring a character screen, 28 December 2026 |
 | One or two pictures, what is allowed and what is not, "stays yours" | `makerFlowWords.door` in kiln-studio |
 | 18 or over | The Kiln Shop seller agreement |
-| Kiln Shop isn't open yet | The shop is closed in production while it is stocked |
+| Selling starts after an onboarding call; the shop and its training are live | Richard, 28 December 2026. Earlier that day production still had `STUDIO_SHOP_CLOSED` set, so check it before a Maker is told to list |
 | Payouts to UK bank accounts so far | `market.cashOutCountries` in kiln-studio's `shared/pricing.json`, which is `GB` only |
 
 ## Training, licences and fairness
@@ -63,7 +63,7 @@ Added on 28 December from Richard's note: protecting character IP and piracy, ve
 
 ## NVIDIA Inception
 
-Added on 28 December at Richard's request, at the very top of the page. It is the home page's approved badge, words and link. CONTENT-SOURCES.md has its source.
+Added on 28 December at Richard's request. He then asked for it much bigger and next to the headline, as the hook, so it is a white card right above "Earn from your characters." It is the home page's approved badge, words and link. CONTENT-SOURCES.md has its source.
 
 ## About Porto Labs and the founder
 
