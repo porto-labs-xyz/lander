@@ -1,0 +1,36 @@
+/* Home: the spy-hole logo sits above the button, at the same width, in the hero's right-hand column. */
+.hero-try { --ember: #e2301d; --ember-deep: #a81c10; width: min(100%, 380px); align-self: end; justify-self: start; }
+.hero-try-logo { display: block; width: 100%; height: auto; }
+.hero-try-ember { fill: var(--ember); animation: kiln-ember 2.6s ease-in-out infinite; }
+.about-hero-bottom .hero-try .hero-action {
+  width: 100%;
+  min-width: 0;
+  min-height: 72px;
+  margin-top: 8px;
+  padding: 14px 22px 16px;
+  border-color: #101112;
+  background: #101112;
+  color: #fff;
+  font: 800 32px/1 var(--display);
+  letter-spacing: -.035em;
+  transition: background-color .16s ease-out;
+}
+.hero-try .hero-action .square { width: 12px; height: 12px; background: var(--ember); }
+@media (hover: hover) { .about-hero-bottom .hero-try .hero-action:hover { background: var(--ink-strong); } }
+
+@keyframes kiln-ember { 50% { fill: var(--ember-deep); } }
+
+/* Rise beside the headline, so the paragraph stays where it was. */
+@media (min-width: 761px) { .hero-try { margin-top: -200px; } }
+@media (min-width: 761px) and (max-width: 1000px) { .hero-try { width: 270px; justify-self: end; } }
+@media (max-width: 760px) {
+  .hero-try { width: 100%; max-width: 460px; }
+}
+/* Short phones: a smaller logo keeps the button on the first screen. */
+@media (max-width: 760px) and (max-height: 740px) {
+  .hero-try-logo { width: 140px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-try-ember { animation: none; }
+  .about-hero-bottom .hero-try .hero-action { transition: none; }
+}
