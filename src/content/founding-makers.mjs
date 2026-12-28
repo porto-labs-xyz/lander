@@ -38,6 +38,20 @@ const licence = [
   ['Some things are off limits.', 'No sexual content, political campaigns or fake endorsements with your character. If someone breaks that, we can end their licence.'],
 ]
 
+const protection = [
+  ['There’s no file to pirate.', 'Buyers use your character inside Kiln. They never receive the trained version, so there’s nothing to leak or pass around.'],
+  ['Copying is against the rules.', 'The licence bans copying your character, reselling it or training another AI on it. If someone breaks the rules, we can suspend their account.'],
+  ['Copies come down.', 'If someone lists a copy of your character on Kiln, report it. We take it down, and the same pictures can’t be uploaded again.'],
+  ['We’re honest about the rest.', 'Nobody can stop every copy on the internet. So we also make the official videos easy to find, and easy to tell apart.'],
+]
+
+const fans = [
+  ['Fans make videos.', 'They buy a character pack and put your character in their own stories.'],
+  ['We share them.', 'With the fan’s OK, videos made with a character pack go on the Kiln Feed and our social media accounts.'],
+  ['Verified channel collabs.', 'Official videos can go out as a collab between your verified channel and ours, so people know they’re the real thing.'],
+  ['You share the ones you love.', 'When a fan’s video really works for you, we’d love you to share it now and then. It’s encouraged, with zero requirement to.'],
+]
+
 const fairness = [
   ['Created characters only.', 'No real people, no public figures, and nobody else’s characters.'],
   ['You give your word.', 'Each time you list, you confirm that you made the character and have the right to sell it. We keep a record.'],
@@ -58,6 +72,12 @@ const questions = [
   ['Can I bring fan art?', 'No. Bring a character you created yourself, not one from a show, a game or another artist, even if you drew the picture.'],
   ['What if someone copies my character?', 'Use the report link on the character’s page. If it copies your work, we take it down.'],
   ['Can I apply from outside the UK?', 'Yes. Payouts only go to UK bank accounts so far, so tell us where you’re based and we’ll let you know where things stand.'],
+]
+
+const founder = [
+  ['Film', 'His first feature, Universe25, premiered at Slamdance in Los Angeles in 2025 and was nominated for the Grand Jury Prize. He wrote it, directed it and composed the music.'],
+  ['Code and crypto', 'He led the protocol team at Movement Labs, and has worked on decentralised systems at Parity Technologies, Fuel Labs and Dapper Labs.'],
+  ['Creator economies', 'He has worked on creator economies and digital marketplaces, including as CTO of a crypto music start-up in London.'],
 ]
 
 const row = ([name, line]) => `<li><strong>${name}</strong><span>${line}</span></li>`
@@ -81,10 +101,14 @@ const main = `<main id="main" class="fm">
 <section class="fm-section" aria-labelledby="fm-why"><h2 id="fm-why">Why bring them here?</h2><ul class="fm-reasons">${reasons.map(row).join('')}</ul></section>
 ${topic('training', 'How training works.', 'Training is how Kiln learns your character, so they look like themselves in every shot. You bring the pictures and Kiln does the rest.', training)}
 ${topic('licence', 'Who can use them.', 'When someone buys your character, they get a Kiln licence. Think of it as casting an actor: they can put them in their films, but they don’t own them.', licence)}
+${topic('protection', 'Protecting your character.', 'Your character is your IP. This is how we guard it against copying and piracy.', protection)}
+<section class="fm-section" id="fans" aria-labelledby="fm-fans"><h2 id="fm-fans">Your fans, your channel.</h2><ul class="fm-reasons">${fans.map(row).join('')}</ul></section>
 ${topic('fair-play', 'How we keep it fair.', 'People need to trust the characters in the shop, and the people behind them. These are the rules, and how we check them.', fairness, `<p class="fm-note">Read our ${terms} and ${privacy}. The Privacy Policy names the companies we work with.</p>`)}
 <section class="fm-section fm-apply" id="apply" aria-labelledby="fm-apply"><div class="fm-apply-words"><h2 id="fm-apply">Apply.</h2><p>Tell us who you are and show us your character.</p><ul class="fm-sheet fm-allowed"><li><strong>Yes</strong><span>AI characters you created</span></li><li><strong>No</strong><span>Camera photos, public figures, someone else’s character</span></li></ul></div>
 <div class="fm-form"><form class="fm-sheet" action="${signupEndpoint}" method="POST" data-enquiry-kind="founding-maker" data-idle-label="Apply">${inputs}<div class="fm-field">${name('about', 'About your character', true)}<textarea id="fm-about" name="about" rows="3" maxlength="2000" placeholder="Who are they? What’s their world?"></textarea></div><label class="fm-confirm"><input type="checkbox" name="confirmed" required><span>${foundingMakerConfirmation}</span></label><div class="form-trap" aria-hidden="true"><label>leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div><p class="form-error" role="alert" hidden></p><button class="fm-action" type="submit"><span data-submit-label>Apply</span><span class="square" aria-hidden="true"></span></button><p class="fm-note">Applying doesn’t hold a place. We’ll email you about it. We use your details only for this, and the form reaches us through Formspree. See our ${terms} and ${privacy}.</p></form><div class="form-status" role="status" tabindex="-1" hidden><h3>Got it. Thank you.</h3><p>We’ll be in touch by email.</p></div></div></section>
 <section class="fm-section" aria-labelledby="fm-questions"><h2 id="fm-questions">Questions.</h2><div class="fm-questions">${questions.map(([question, answer]) => `<details><summary>${question}</summary><p>${answer}</p></details>`).join('')}</div></section>
+<section class="fm-section fm-about" id="about" aria-labelledby="fm-about-title"><h2 id="fm-about-title">About Porto Labs.</h2><div><p class="fm-mission">We put powerful creative tools in creators’ hands so they can create what they imagine, keep control of their work, and earn when others draw on it.</p><p class="fm-company">Porto Labs makes Kiln. It was founded on 11 September 2026 by Richard Melkonian, and is a UK limited company.</p></div></section>
+<section class="fm-section fm-founder" aria-labelledby="fm-founder"><img src="/assets/founding/richard-melkonian.webp" width="1200" height="1200" alt="Richard Melkonian, with dark curly hair and a beard, in a black jumper against a stone wall." loading="lazy" decoding="async"><div><h2 id="fm-founder">About our founder.</h2><p class="fm-company">Richard Melkonian is a filmmaker, composer and creative coder based in London.</p><ul class="fm-sheet fm-rows">${founder.map(row).join('')}</ul></div></section>
 </main>`
 
 export default {

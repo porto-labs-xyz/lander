@@ -33,6 +33,18 @@ If the public figure check is switched on, change "We don't use it to recognise 
 
 The pictures are Mara, from Kiln's own @third.floor.left account: [her room](../static/assets/founding/mara-room.webp) and [the lip ring](../static/assets/founding/mara-ring.webp). Richard chose her on 28 December in place of the Courier from the launch reel, who was on the page when it first went live. The [sharing card](../static/images/kiln-share-founding-makers-mara.png) uses the first, under a new filename to sidestep cached previews.
 
+## Protecting a character, and fan videos
+
+Added on 28 December from Richard's note: protecting character IP and piracy, verified channel collabs, fan videos made with a character pack shared on the Kiln Feed and Kiln's social accounts, and Founding Makers encouraged, never required, to share a fan's video that worked for them.
+
+- Copying, reselling and training another AI are banned by the Licence Terms, section 3. Suspension is section 7 of the Terms of Service.
+- "With the fan's OK" is there because section 13 of the Terms of Service says Kiln won't use a person's outputs in marketing without separate permission. Neither the terms nor the licence has that permission yet. Kiln needs it before posting a fan's video on its own accounts.
+- A verified channel collab is a way of posting, from the Maker's channel and Kiln's together. Nothing in Studio marks a video as verified.
+
+## About Porto Labs and the founder
+
+Added on 28 December at Richard's request. The founding date, the founder and the company type are his words. The mission is the home page's own sentence. The portrait is [his headshot](../static/assets/founding/richard-melkonian.webp), supplied that day, resized and converted to sRGB with no other change. The bio lines come from his own account and are public: Slamdance 2025 and the Grand Jury nomination, his roles at Movement Labs, Parity Technologies, Fuel Labs and Dapper Labs, and CTO of a crypto music start-up. Older notes in CONTENT-SOURCES.md credit a co-founder; this page follows the 28 December instruction.
+
 ## The form
 
 It posts to the site's existing Formspree endpoint as `kind: founding-maker`, with the subject "Founding Maker: name (handle)", through `src/lib/enquiry-form.mjs`. It never opts anyone in to marketing. No real application was sent while building it, so delivery to an inbox is unverified.
