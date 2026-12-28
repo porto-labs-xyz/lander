@@ -103,6 +103,7 @@
 .fm-company { max-width: 48ch; margin-top: 24px; font-size: 20px; line-height: 1.45; }
 .fm-founder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8vw; align-items: start; background: #f4f4f0; }
 .fm-founder img { width: 100%; height: auto; border-radius: 3px; }
+.fm-founder + .fm-section { padding-top: clamp(56px, 6vw, 96px); }
 .fm-founder .fm-company { margin-top: 20px; }
 .fm-founder .fm-sheet { margin-top: 28px; }
 

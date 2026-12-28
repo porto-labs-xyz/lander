@@ -45,7 +45,6 @@ The opening is a real pottery kiln at full heat, looking down on a bowl inside i
 
 | [Film camera](../static/assets/founding/camera.webp) | Levi Stute | https://unsplash.com/photos/a-red-light-shines-on-a-camera-in-a-dark-room-TmNiKKhopR0 |
 | [Drinks](../static/assets/founding/drinks.webp), for Celebrate | Made with Recraft V4.1 on 28 December, grain added | Richard wanted a bratty party-drinks picture here, not the club crowd |
-| [Projector](../static/assets/founding/projector.webp), mirrored | Jeremy Yap | https://unsplash.com/photos/J39X2xX_8CQ |
 | [Cups on kiln bricks](../static/assets/founding/cups.webp) | Viviane Okubo | https://unsplash.com/photos/assorted-pottery-2ZnkIsutb4g |
 | [Embers](../static/assets/founding/embers.webp) | Alican Leblebici | https://unsplash.com/photos/glowing-hot-embers-and-coals-in-a-fire-5w2hjEJ06b0 |
 
@@ -67,6 +66,8 @@ Added on 28 December from Richard's note: protecting character IP and piracy, ve
 Added on 28 December at Richard's request, at the very top of the page. It is the home page's approved badge, words and link. CONTENT-SOURCES.md has its source.
 
 ## About Porto Labs and the founder
+
+On 28 December Richard moved both sections up the page, in place of the Imagine picture and heading. They sit after Why bring them here? and before How training works.
 
 Added on 28 December at Richard's request. The founding date, the founder and the company type are his words. The mission is the home page's own sentence. The portrait is [his headshot](../static/assets/founding/richard-melkonian.webp), supplied that day, resized and converted to sRGB with no other change. The bio lines come from his own account and are public: Slamdance 2025 and the Grand Jury nomination, his roles at Movement Labs, Parity Technologies, Fuel Labs and Dapper Labs, and CTO of a crypto music start-up. Older notes in CONTENT-SOURCES.md credit a co-founder; this page follows the 28 December instruction.
 
