@@ -43,6 +43,14 @@ The opening is a real pottery kiln at full heat, looking down on a bowl inside i
 | [Kiln, desktop](../static/assets/founding/kiln.webp) and [phone](../static/assets/founding/kiln-phone.webp) | Viviane Okubo | https://unsplash.com/photos/round-gray-steel-container-o1cQD9qbPbk |
 | [Mirror ball](../static/assets/founding/disco.webp) | Ramin Talebi | https://unsplash.com/photos/disco-ball-with-red-light-trails-hs4L9RTKq1w |
 
+| [Film camera](../static/assets/founding/camera.webp) | Levi Stute | https://unsplash.com/photos/a-red-light-shines-on-a-camera-in-a-dark-room-TmNiKKhopR0 |
+| [Club](../static/assets/founding/club.webp) | Aleksandr Popov | https://unsplash.com/photos/people-silhouettes-in-red-light-R25Q-pAUeY8 |
+| [Projector](../static/assets/founding/projector.webp), mirrored | Jeremy Yap | https://unsplash.com/photos/J39X2xX_8CQ |
+| [Cups on kiln bricks](../static/assets/founding/cups.webp) | Viviane Okubo | https://unsplash.com/photos/assorted-pottery-2ZnkIsutb4g |
+| [Embers](../static/assets/founding/embers.webp) | Alican Leblebici | https://unsplash.com/photos/glowing-hot-embers-and-coals-in-a-fire-5w2hjEJ06b0 |
+
+Richard's brief for pictures, 28 December: creative art, filmmaking, nightlife, counterculture and fire. For the layout: a brochure that sells an experience, "to create to imagine to build to found with me", not a corporate page. So the page runs as spreads, each opened by a full-width picture and one word, and the rules sit in the same paper style as everything else under "House rules."
+
 The page says Kiln takes created characters only, so don't put a photograph of a real person where it could be taken for one. The [sharing card](../static/images/kiln-share-founding-kiln.png) uses the kiln too, under a new filename to sidestep cached previews.
 
 ## Protecting a character, and fan videos
