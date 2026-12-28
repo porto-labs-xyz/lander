@@ -14,7 +14,7 @@
 | Kiln Shop isn't open yet | The shop is closed in production while it is stocked |
 | Payouts to UK bank accounts so far | `market.cashOutCountries` in kiln-studio's `shared/pricing.json`, which is `GB` only |
 
-The pictures are the Courier, from Kiln's own @last.courier account and the launch reel: [street](../static/assets/founding/courier-street.webp) and [ride](../static/assets/founding/courier-ride.webp). The [sharing card](../static/images/kiln-share-founding-makers.png) uses the first.
+The pictures are Mara, from Kiln's own @third.floor.left account: [her room](../static/assets/founding/mara-room.webp) and [the lip ring](../static/assets/founding/mara-ring.webp). Richard chose her on 28 December in place of the Courier from the launch reel, who was on the page when it first went live. The [sharing card](../static/images/kiln-share-founding-makers-mara.png) uses the first, under a new filename to sidestep cached previews.
 
 ## The form
 

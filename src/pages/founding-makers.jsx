@@ -14,7 +14,7 @@ export function Head() {
       title={content.title}
       description={content.description}
       path={content.path}
-      shareImage={{ path: '/images/kiln-share-founding-makers.png', alt: '“Become a Founding Maker.” beside the Courier, a character made in Kiln, on a wet street at night.' }}
+      shareImage={{ path: '/images/kiln-share-founding-makers-mara.png', alt: '“Become a Founding Maker.” beside Mara, a character made in Kiln, in her bedroom.' }}
     />
   )
 }
