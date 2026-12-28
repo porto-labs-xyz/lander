@@ -97,13 +97,9 @@ const questions = [
 ]
 
 const founder = [
-  ['Film', 'His first feature, Universe25, premiered at Slamdance in Los Angeles in 2025 and was nominated for the Grand Jury Prize. He wrote it, directed it and composed the music.'],
-  ['Music and opera', 'He earned a BMus in classical composition and a master’s in opera making at the Guildhall School of Music &amp; Drama, the latter in association with the Royal Opera House.'],
-  ['Theatre and performance', 'Selected for The Old Vic 12 in 2019, he composed for the world premiere of Arthur Miller’s No Villain and was commissioned by Mahogany Opera for a new work at London’s Institute of Contemporary Arts.'],
-  ['Music production', 'He has arranged strings for Jordan Rakei and collaborated with him on the duo project Kwalia.'],
-  ['Technology', 'A Rust and TypeScript engineer, he led the protocol team at Movement Labs and worked on decentralised systems at Parity Technologies, Fuel Labs and Dapper Labs.'],
-  ['Creator economies', 'He has worked on creator economies and digital marketplaces, including as CTO of a crypto music start-up in London.'],
-  ['Founder development', 'His approach to building Kiln has been informed by <a href="https://altalab.ai/">Alta Labs Accelerator</a>, the founder programme by <a href="https://altair.vc/">AltaIR Capital</a>.'],
+  ['Films &amp; Music', 'Richard wrote, directed and scored Universe25, a Grand Jury Prize nominee at Slamdance 2025. He studied composition and opera at the Guildhall School of Music &amp; Drama, in association with the Royal Opera House, and has worked with The Old Vic and Jordan Rakei.'],
+  ['Technology', 'A Rust and TypeScript engineer, he led the protocol team at Movement Labs and has worked on decentralised systems at Parity Technologies, Fuel Labs and Dapper Labs.'],
+  ['Creator Economies &amp; Founder Development', 'Former CTO of a crypto music start-up, with experience in creator marketplaces. His approach to Kiln draws on <a href="https://altalab.ai/">Alta Labs Accelerator</a> by <a href="https://altair.vc/">AltaIR Capital</a>.'],
 ]
 
 const band = (file, word, alt) => `<figure class="fm-band"><img src="/assets/founding/${file}.webp" width="2000" height="900" alt="${alt}" loading="lazy" decoding="async"><figcaption aria-hidden="true">${word}</figcaption></figure>`
@@ -141,7 +137,7 @@ ${topic('protection', 'Protecting your character.', 'Your character is your IP. 
 ${topic('screenshots', 'What about screenshots?', 'Anyone can take a screenshot of anything, and that includes your character. We can’t stop that, but there are two good reasons not to bother.', screenshots)}
 <section class="fm-section" id="fans" aria-labelledby="fm-fans"><h2 id="fm-fans">Your fans, your channel.</h2><ul class="fm-reasons">${fans.map(row).join('')}</ul></section>
 ${topic('fair-play', 'House rules.', 'A good shop runs on trust. These rules keep it fair for you, and for the people who buy from you.', fairness, `<p class="fm-note">Read our ${terms} and ${privacy}. The Privacy Policy names the companies we work with.</p>`)}
-${band('embers', 'Found it with me.', 'Glowing embers.')}
+${band('embers', 'Make it with me.', 'Glowing embers.')}
 <section class="fm-section fm-apply" id="apply" aria-labelledby="fm-apply"><div class="fm-apply-words"><h2 id="fm-apply">Apply.</h2><p>Tell us who you are and show us your character.</p><ul class="fm-sheet fm-allowed"><li><strong>Yes</strong><span>AI characters you created</span></li><li><strong>No</strong><span>Camera photos, public figures, someone else’s character</span></li></ul></div>
 <div class="fm-form"><form class="fm-sheet" action="${signupEndpoint}" method="POST" data-enquiry-kind="founding-maker" data-idle-label="Apply">${inputs}<div class="fm-field">${name('about', 'About your character', true)}<textarea id="fm-about" name="about" rows="3" maxlength="2000" placeholder="Who are they? What’s their world?"></textarea></div><label class="fm-confirm"><input type="checkbox" name="confirmed" required><span>${foundingMakerConfirmation}</span></label><div class="form-trap" aria-hidden="true"><label>leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div><p class="form-error" role="alert" hidden></p><button class="fm-action" type="submit"><span data-submit-label>Apply</span><span class="square" aria-hidden="true"></span></button><p class="fm-note">Applying doesn’t hold a place. We’ll email you about it. We use your details only for this, and the form reaches us through Formspree. See our ${terms} and ${privacy}.</p></form><div class="form-status" role="status" tabindex="-1" hidden><h3>Got it. Thank you.</h3><p>We’ll be in touch by email.</p></div></div></section>
 <section class="fm-section" aria-labelledby="fm-questions"><h2 id="fm-questions">Questions.</h2><div class="fm-questions">${questions.map(([question, answer]) => `<details><summary>${question}</summary><p>${answer}</p></details>`).join('')}</div></section>
