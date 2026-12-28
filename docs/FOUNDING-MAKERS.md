@@ -60,6 +60,16 @@ Added on 28 December from Richard's note: protecting character IP and piracy, ve
 - Screenshots, added the same day from Richard's second note: the trained version is tied to the licence sold to a fan in packs and the training file can't be exchanged; a screenshot has no training behind it, and training is expensive to run; a stolen character can only go out on an unverified channel. "Only a pack buyer's video can appear on Kiln's accounts or the Maker's" is written as fan videos, because Makers and Kiln post their own videos too. It is a rule about what we share, and nothing in Studio enforces it.
 - A verified channel collab is a way of posting, from the Maker's channel and Kiln's together. Nothing in Studio marks a video as verified.
 
+## Packs and pricing
+
+Added on 28 December. Richard asked for the packs and pricing to be loud and clear, and for it to be unmistakable that a used-up pack ends generation with that character.
+
+- Sizes 5, 10, 20, 50 and discounts 0, 5%, 10%, 20%: `generationPacks` in kiln-studio's `shared/pricing.json`.
+- Fee from $1 to $500, paid when the pack is bought, 7-day return of an unused pack, the painting charge: the seller agreement and the pack addendum.
+- The example uses a $2 fee. A Maker's share is fee x pictures x (1 - discount), then 80% after the first 3 months.
+- A generation is one new picture, so the page says pictures, not films.
+- Richard also asked to say the limit is "guaranteed, verifiable, and built in at the AI model level". The page does not say that. In kiln-studio the count is kept by the shop's server, and nothing lets a Maker verify it. Add those words only once they are true and can be shown. He then mentioned a public GraphQL API for licences and usage, due within two weeks, and decided the page should not commit to it yet.
+
 ## NVIDIA Inception
 
 Added on 28 December at Richard's request. He then asked for it much bigger and next to the headline, as the hook, so it is a white card right above "Earn from your characters." It is the home page's approved badge, words and link. CONTENT-SOURCES.md has its source.
