@@ -12,7 +12,7 @@ export default function Seo({ title, description, path, hero = false, themeColor
   const { siteUrl, sharingOrigin } = site.siteMetadata
   const url = `${siteUrl}${path}`
   const image = `${sharingOrigin}${shareImage?.path ?? "/images/kiln-share-spy-hole.png"}`
-  const imageAlt = shareImage?.alt ?? 'The Kiln logo with a red dot on the i, above “Independent minds.” on white.'
+  const imageAlt = shareImage?.alt ?? '“Independent minds.” beside the Kiln logo, with a red dot on the i, on white.'
   return <>
     <html lang="en" />
     <title>{title}</title>
