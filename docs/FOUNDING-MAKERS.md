@@ -64,6 +64,7 @@ Added on 28 December from Richard's note: protecting character IP and piracy, ve
 
 Added on 28 December. Richard asked for the packs and pricing to be loud and clear, and for it to be unmistakable that a used-up pack ends generation with that character.
 
+- The heading is "How you get paid." with "Packs and pricing" small beneath it. Richard asked for that on 28 December.
 - Sizes 5, 10, 20, 50 and discounts 0, 5%, 10%, 20%: `generationPacks` in kiln-studio's `shared/pricing.json`.
 - Fee from $1 to $500, paid when the pack is bought, 7-day return of an unused pack, the painting charge: the seller agreement and the pack addendum.
 - The example uses a $2 fee. A Maker's share is fee x pictures x (1 - discount), then 80% after the first 3 months.
